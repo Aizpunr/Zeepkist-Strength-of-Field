@@ -2,9 +2,9 @@
   "version": "2026-12-16",
   "regression": {
     "form": "ELO = a + b * log(gtr_rank)",
-    "intercept": 2109.713,
-    "slope": -118.5382,
-    "r_squared": 0.7891,
+    "intercept": 2109.8428,
+    "slope": -118.561,
+    "r_squared": 0.7892,
     "n_fit": 258,
     "min_events_for_fit": 5,
     "fit_target": "cross-comp ELO"
@@ -14,7 +14,7 @@
     {
       "steam_id": "76561198050792757",
       "name": "justMaki",
-      "elo": 2156.5,
+      "elo": 2156.3,
       "source": "crosscomp",
       "crosscomp_events": 172,
       "crosscomp_wins": 89
@@ -22,7 +22,7 @@
     {
       "steam_id": "76561199024808939",
       "name": "Kernkob",
-      "elo": 2100.9,
+      "elo": 2101.0,
       "source": "crosscomp",
       "crosscomp_events": 173,
       "crosscomp_wins": 77
@@ -30,7 +30,7 @@
     {
       "steam_id": "76561199126724675",
       "name": "ZOMAN",
-      "elo": 2064.3,
+      "elo": 2064.2,
       "source": "crosscomp",
       "crosscomp_events": 181,
       "crosscomp_wins": 54
@@ -38,7 +38,7 @@
     {
       "steam_id": "76561198851912263",
       "name": "Lexer",
-      "elo": 1993.5,
+      "elo": 1993.4,
       "source": "crosscomp",
       "crosscomp_events": 270,
       "crosscomp_wins": 9
@@ -70,7 +70,7 @@
     {
       "steam_id": "76561198896246339",
       "name": "RoundNzt",
-      "elo": 1944.4,
+      "elo": 1944.2,
       "source": "crosscomp",
       "crosscomp_events": 221,
       "crosscomp_wins": 16
@@ -78,7 +78,7 @@
     {
       "steam_id": "76561199027567424",
       "name": "Hydro",
-      "elo": 1927.8,
+      "elo": 1927.9,
       "source": "crosscomp",
       "crosscomp_events": 105,
       "crosscomp_wins": 10
@@ -94,7 +94,7 @@
     {
       "steam_id": "76561198212710700",
       "name": "Minkus",
-      "elo": 1916.3,
+      "elo": 1916.2,
       "source": "crosscomp",
       "crosscomp_events": 91,
       "crosscomp_wins": 3
@@ -110,7 +110,7 @@
     {
       "steam_id": "76561199590715014",
       "name": "Stick",
-      "elo": 1893.3,
+      "elo": 1893.4,
       "source": "crosscomp",
       "crosscomp_events": 132,
       "crosscomp_wins": 9
@@ -142,7 +142,7 @@
     {
       "steam_id": "76561198041494034",
       "name": "Mμ",
-      "elo": 1774.2,
+      "elo": 1774.0,
       "source": "crosscomp",
       "crosscomp_events": 126,
       "crosscomp_wins": 2
@@ -214,7 +214,7 @@
     {
       "steam_id": "76561199082360966",
       "name": "B_ES",
-      "elo": 1729.3,
+      "elo": 1729.4,
       "source": "crosscomp",
       "crosscomp_events": 32,
       "crosscomp_wins": 0
@@ -270,7 +270,7 @@
     {
       "steam_id": "76561198091849339",
       "name": "Hi Im Yolo",
-      "elo": 1697.6,
+      "elo": 1697.2,
       "source": "crosscomp",
       "crosscomp_events": 192,
       "crosscomp_wins": 0
@@ -302,7 +302,7 @@
     {
       "steam_id": "76561197997929590",
       "name": "Gimpel",
-      "elo": 1680.4,
+      "elo": 1679.7,
       "source": "crosscomp",
       "crosscomp_events": 75,
       "crosscomp_wins": 0
@@ -310,7 +310,7 @@
     {
       "steam_id": "76561199186342067",
       "name": "PlusMicron",
-      "elo": 1679.1,
+      "elo": 1678.5,
       "source": "crosscomp",
       "crosscomp_events": 125,
       "crosscomp_wins": 1
@@ -318,7 +318,7 @@
     {
       "steam_id": "76561198213715297",
       "name": "stindt",
-      "elo": 1670.1,
+      "elo": 1669.8,
       "source": "crosscomp",
       "crosscomp_events": 51,
       "crosscomp_wins": 0
@@ -382,7 +382,7 @@
     {
       "steam_id": "76561198056113005",
       "name": "Six",
-      "elo": 1649.9,
+      "elo": 1649.5,
       "source": "crosscomp",
       "crosscomp_events": 115,
       "crosscomp_wins": 1
@@ -390,7 +390,7 @@
     {
       "steam_id": "76561198126038296",
       "name": "Noxitu",
-      "elo": 1646.8,
+      "elo": 1646.2,
       "source": "crosscomp",
       "crosscomp_events": 198,
       "crosscomp_wins": 0
@@ -404,19 +404,19 @@
       "crosscomp_wins": 0
     },
     {
+      "steam_id": "76561199135775747",
+      "name": "Renergy",
+      "elo": 1644.0,
+      "source": "crosscomp",
+      "crosscomp_events": 55,
+      "crosscomp_wins": 0
+    },
+    {
       "steam_id": "76561198842622746",
       "name": "Beans",
       "elo": 1644.0,
       "source": "crosscomp",
       "crosscomp_events": 45,
-      "crosscomp_wins": 0
-    },
-    {
-      "steam_id": "76561199135775747",
-      "name": "Renergy",
-      "elo": 1643.9,
-      "source": "crosscomp",
-      "crosscomp_events": 55,
       "crosscomp_wins": 0
     },
     {
@@ -438,7 +438,7 @@
     {
       "steam_id": "76561198846673916",
       "name": "Matic_D",
-      "elo": 1638.4,
+      "elo": 1638.1,
       "source": "crosscomp",
       "crosscomp_events": 139,
       "crosscomp_wins": 0
@@ -502,7 +502,7 @@
     {
       "steam_id": "76561198082490487",
       "name": "M4rv",
-      "elo": 1612.1,
+      "elo": 1612.2,
       "source": "crosscomp",
       "crosscomp_events": 26,
       "crosscomp_wins": 0
@@ -518,7 +518,7 @@
     {
       "steam_id": "76561197972890120",
       "name": "aizpun",
-      "elo": 1610.2,
+      "elo": 1609.7,
       "source": "crosscomp",
       "crosscomp_events": 93,
       "crosscomp_wins": 0
@@ -546,6 +546,14 @@
       "source": "crosscomp",
       "crosscomp_events": 43,
       "crosscomp_wins": 2
+    },
+    {
+      "steam_id": "76561198157436732",
+      "name": "variableferret",
+      "elo": 1592.7,
+      "source": "crosscomp",
+      "crosscomp_events": 47,
+      "crosscomp_wins": 0
     },
     {
       "steam_id": "76561198021974488",
@@ -590,7 +598,7 @@
     {
       "steam_id": "76561198103955123",
       "name": "IronDragon111000",
-      "elo": 1585.1,
+      "elo": 1584.5,
       "source": "crosscomp",
       "crosscomp_events": 48,
       "crosscomp_wins": 0
@@ -625,14 +633,6 @@
       "elo": 1576.5,
       "source": "crosscomp",
       "crosscomp_events": 16,
-      "crosscomp_wins": 0
-    },
-    {
-      "steam_id": "76561198157436732",
-      "name": "variableferret",
-      "elo": 1574.8,
-      "source": "crosscomp",
-      "crosscomp_events": 48,
       "crosscomp_wins": 0
     },
     {
@@ -758,7 +758,7 @@
     {
       "steam_id": "76561198083300332",
       "name": "K410K3N",
-      "elo": 1550.5,
+      "elo": 1550.0,
       "source": "crosscomp",
       "crosscomp_events": 94,
       "crosscomp_wins": 0
@@ -1038,7 +1038,7 @@
     {
       "steam_id": "76561198879588467",
       "name": "Mr Croc",
-      "elo": 1523.1,
+      "elo": 1523.2,
       "source": "crosscomp",
       "crosscomp_events": 19,
       "crosscomp_wins": 0
@@ -1422,7 +1422,7 @@
     {
       "steam_id": "76561198016904215",
       "name": "pannekoekbijter",
-      "elo": 1512.7,
+      "elo": 1512.8,
       "source": "crosscomp",
       "crosscomp_events": 19,
       "crosscomp_wins": 0
@@ -3252,14 +3252,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198325331655",
-      "name": "Jorts",
-      "elo": 1501.5,
-      "source": "crosscomp",
-      "crosscomp_events": 16,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198416322737",
       "name": "BOMBO",
       "elo": 1501.5,
@@ -3505,6 +3497,14 @@
       "elo": 1501.1,
       "source": "crosscomp",
       "crosscomp_events": 1,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198325331655",
+      "name": "Jorts",
+      "elo": 1501.1,
+      "source": "crosscomp",
+      "crosscomp_events": 16,
       "crosscomp_wins": 0
     },
     {
@@ -4404,14 +4404,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198305054806",
-      "name": "wokonbike",
-      "elo": 1499.8,
-      "source": "crosscomp",
-      "crosscomp_events": 78,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561197997578676",
       "name": "Loud Tyler",
       "elo": 1499.7,
@@ -4561,6 +4553,14 @@
       "elo": 1499.3,
       "source": "crosscomp",
       "crosscomp_events": 2,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198305054806",
+      "name": "wokonbike",
+      "elo": 1499.3,
+      "source": "crosscomp",
+      "crosscomp_events": 78,
       "crosscomp_wins": 0
     },
     {
@@ -6396,14 +6396,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198067772153",
-      "name": "ionic funk",
-      "elo": 1492.1,
-      "source": "crosscomp",
-      "crosscomp_events": 1,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198119767951",
       "name": "Sek-C",
       "elo": 1492.1,
@@ -6462,6 +6454,14 @@
     {
       "steam_id": "76561199051327850",
       "name": "Cjamazing247",
+      "elo": 1492.0,
+      "source": "crosscomp",
+      "crosscomp_events": 1,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198067772153",
+      "name": "ionic funk",
       "elo": 1492.0,
       "source": "crosscomp",
       "crosscomp_events": 1,
@@ -6662,7 +6662,7 @@
     {
       "steam_id": "76561198247811880",
       "name": "TW 17",
-      "elo": 1491.6,
+      "elo": 1491.5,
       "source": "crosscomp",
       "crosscomp_events": 1,
       "crosscomp_wins": 0
@@ -7716,14 +7716,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198085776854",
-      "name": "Brosiphina",
-      "elo": 1488.9,
-      "source": "crosscomp",
-      "crosscomp_events": 1,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198437869207",
       "name": "sven kip",
       "elo": 1488.9,
@@ -7743,6 +7735,14 @@
       "steam_id": "76561198117319744",
       "name": "Letsche",
       "elo": 1488.9,
+      "source": "crosscomp",
+      "crosscomp_events": 1,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198085776854",
+      "name": "Brosiphina",
+      "elo": 1488.8,
       "source": "crosscomp",
       "crosscomp_events": 1,
       "crosscomp_wins": 0
@@ -11876,14 +11876,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561199194961353",
-      "name": "Hunter",
-      "elo": 1479.1,
-      "source": "crosscomp",
-      "crosscomp_events": 7,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561199218029567",
       "name": "MissMomo<3",
       "elo": 1479.0,
@@ -12164,6 +12156,14 @@
       "crosscomp_wins": 0
     },
     {
+      "steam_id": "76561199194961353",
+      "name": "Hunter",
+      "elo": 1478.5,
+      "source": "crosscomp",
+      "crosscomp_events": 7,
+      "crosscomp_wins": 0
+    },
+    {
       "steam_id": "76561199114318530",
       "name": "HelloVeryNiceToMeet",
       "elo": 1478.4,
@@ -12236,14 +12236,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198116389177",
-      "name": "Graf",
-      "elo": 1478.3,
-      "source": "crosscomp",
-      "crosscomp_events": 1,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198328391009",
       "name": "Sly",
       "elo": 1478.2,
@@ -12270,6 +12262,14 @@
     {
       "steam_id": "76561198059737170",
       "name": "Dasdreac",
+      "elo": 1478.2,
+      "source": "crosscomp",
+      "crosscomp_events": 1,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198116389177",
+      "name": "Graf",
       "elo": 1478.2,
       "source": "crosscomp",
       "crosscomp_events": 1,
@@ -12980,14 +12980,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561199078719697",
-      "name": "senidea",
-      "elo": 1476.7,
-      "source": "crosscomp",
-      "crosscomp_events": 2,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561199015207723",
       "name": "jonny ◥▶ ◀◤",
       "elo": 1476.7,
@@ -13001,6 +12993,14 @@
       "elo": 1476.6,
       "source": "crosscomp",
       "crosscomp_events": 1,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561199078719697",
+      "name": "senidea",
+      "elo": 1476.6,
+      "source": "crosscomp",
+      "crosscomp_events": 2,
       "crosscomp_wins": 0
     },
     {
@@ -13828,14 +13828,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198074584552",
-      "name": "MarcSubstitute",
-      "elo": 1469.3,
-      "source": "crosscomp",
-      "crosscomp_events": 12,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561199483375021",
       "name": "Mr. Mustache",
       "elo": 1469.1,
@@ -13857,6 +13849,14 @@
       "elo": 1468.7,
       "source": "crosscomp",
       "crosscomp_events": 4,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198074584552",
+      "name": "MarcSubstitute",
+      "elo": 1468.5,
+      "source": "crosscomp",
+      "crosscomp_events": 12,
       "crosscomp_wins": 0
     },
     {
@@ -14718,7 +14718,7 @@
     {
       "steam_id": "76561198172378351",
       "name": "Brachaldis",
-      "elo": 1455.1,
+      "elo": 1455.0,
       "source": "crosscomp",
       "crosscomp_events": 5,
       "crosscomp_wins": 0
@@ -14726,7 +14726,7 @@
     {
       "steam_id": "76561198333170024",
       "name": "perdant",
-      "elo": 1455.1,
+      "elo": 1454.5,
       "source": "crosscomp",
       "crosscomp_events": 6,
       "crosscomp_wins": 0
@@ -14804,17 +14804,17 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198308080027",
-      "name": "Avidos",
+      "steam_id": "76561198090699898",
+      "name": "gamerkid8",
       "elo": 1451.3,
       "source": "crosscomp",
       "crosscomp_events": 3,
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198090699898",
-      "name": "gamerkid8",
-      "elo": 1451.3,
+      "steam_id": "76561198308080027",
+      "name": "Avidos",
+      "elo": 1451.2,
       "source": "crosscomp",
       "crosscomp_events": 3,
       "crosscomp_wins": 0
@@ -14908,14 +14908,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198030518760",
-      "name": "ActuallyRuben",
-      "elo": 1447.6,
-      "source": "crosscomp",
-      "crosscomp_events": 9,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198139937395",
       "name": "Massagraf",
       "elo": 1447.3,
@@ -14932,9 +14924,17 @@
       "crosscomp_wins": 0
     },
     {
+      "steam_id": "76561198030518760",
+      "name": "ActuallyRuben",
+      "elo": 1446.6,
+      "source": "crosscomp",
+      "crosscomp_events": 9,
+      "crosscomp_wins": 0
+    },
+    {
       "steam_id": "76561198056901817",
       "name": "(..)Mercy",
-      "elo": 1447.2,
+      "elo": 1446.4,
       "source": "crosscomp",
       "crosscomp_events": 5,
       "crosscomp_wins": 0
@@ -14942,7 +14942,7 @@
     {
       "steam_id": "76561198147823227",
       "name": "Alpha_Romeo_Tango_Yankee",
-      "elo": 1446.2,
+      "elo": 1446.1,
       "source": "crosscomp",
       "crosscomp_events": 5,
       "crosscomp_wins": 0
@@ -15172,14 +15172,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198928346484",
-      "name": "meganuke22",
-      "elo": 1437.6,
-      "source": "crosscomp",
-      "crosscomp_events": 5,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561197962913845",
       "name": "JoeRobot",
       "elo": 1437.4,
@@ -15193,6 +15185,14 @@
       "elo": 1437.1,
       "source": "crosscomp",
       "crosscomp_events": 4,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198928346484",
+      "name": "meganuke22",
+      "elo": 1436.8,
+      "source": "crosscomp",
+      "crosscomp_events": 5,
       "crosscomp_wins": 0
     },
     {
@@ -15446,7 +15446,7 @@
     {
       "steam_id": "76561199890574393",
       "name": "Barn",
-      "elo": 1427.3,
+      "elo": 1427.2,
       "source": "crosscomp",
       "crosscomp_events": 11,
       "crosscomp_wins": 0
@@ -15460,19 +15460,19 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198436545129",
-      "name": "DaimyoN",
-      "elo": 1426.4,
-      "source": "crosscomp",
-      "crosscomp_events": 7,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561199152921323",
       "name": "Babup",
       "elo": 1426.4,
       "source": "crosscomp",
       "crosscomp_events": 9,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198436545129",
+      "name": "DaimyoN",
+      "elo": 1426.3,
+      "source": "crosscomp",
+      "crosscomp_events": 7,
       "crosscomp_wins": 0
     },
     {
@@ -15500,19 +15500,19 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561199021595055",
-      "name": "That Weird Guy",
-      "elo": 1425.1,
-      "source": "crosscomp",
-      "crosscomp_events": 13,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198017223402",
       "name": "Knorrepot",
       "elo": 1424.2,
       "source": "crosscomp",
       "crosscomp_events": 3,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561199021595055",
+      "name": "That Weird Guy",
+      "elo": 1424.2,
+      "source": "crosscomp",
+      "crosscomp_events": 13,
       "crosscomp_wins": 0
     },
     {
@@ -15868,19 +15868,19 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198025387250",
-      "name": "[bad]kkincaid97",
-      "elo": 1406.4,
-      "source": "crosscomp",
-      "crosscomp_events": 18,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561199106797515",
       "name": "Empty_Guiwix",
       "elo": 1406.2,
       "source": "crosscomp",
       "crosscomp_events": 2,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561198025387250",
+      "name": "[bad]kkincaid97",
+      "elo": 1405.5,
+      "source": "crosscomp",
+      "crosscomp_events": 18,
       "crosscomp_wins": 0
     },
     {
@@ -16164,14 +16164,6 @@
       "crosscomp_wins": 0
     },
     {
-      "steam_id": "76561198010296962",
-      "name": "timesprout",
-      "elo": 1397.1,
-      "source": "crosscomp",
-      "crosscomp_events": 67,
-      "crosscomp_wins": 0
-    },
-    {
       "steam_id": "76561198022845629",
       "name": "just_cody",
       "elo": 1396.7,
@@ -16188,19 +16180,19 @@
       "crosscomp_wins": 0
     },
     {
+      "steam_id": "76561198010296962",
+      "name": "timesprout",
+      "elo": 1396.2,
+      "source": "crosscomp",
+      "crosscomp_events": 67,
+      "crosscomp_wins": 0
+    },
+    {
       "steam_id": "76561199056666486",
       "name": "crcollins1013",
       "elo": 1395.2,
       "source": "crosscomp",
       "crosscomp_events": 2,
-      "crosscomp_wins": 0
-    },
-    {
-      "steam_id": "76561199093841299",
-      "name": "Shinikage221",
-      "elo": 1392.7,
-      "source": "crosscomp",
-      "crosscomp_events": 45,
       "crosscomp_wins": 0
     },
     {
@@ -16265,6 +16257,14 @@
       "elo": 1391.9,
       "source": "crosscomp",
       "crosscomp_events": 18,
+      "crosscomp_wins": 0
+    },
+    {
+      "steam_id": "76561199093841299",
+      "name": "Shinikage221",
+      "elo": 1391.7,
+      "source": "crosscomp",
+      "crosscomp_events": 45,
       "crosscomp_wins": 0
     },
     {
@@ -16382,7 +16382,7 @@
     {
       "steam_id": "76561198714739796",
       "name": "PulchritudinousPlum",
-      "elo": 1706.5,
+      "elo": 1706.6,
       "source": "gtr",
       "gtr_rank": 30,
       "gtr_points": 135851
@@ -16446,7 +16446,7 @@
     {
       "steam_id": "76561198450617537",
       "name": "Agent_Lynx",
-      "elo": 1491.5,
+      "elo": 1491.6,
       "source": "gtr",
       "gtr_rank": 184,
       "gtr_points": 92810
@@ -16502,7 +16502,7 @@
     {
       "steam_id": "76561198984933444",
       "name": "VoidLeech",
-      "elo": 1466.6,
+      "elo": 1466.7,
       "source": "gtr",
       "gtr_rank": 227,
       "gtr_points": 85167
@@ -16822,10 +16822,10 @@
     {
       "steam_id": "76561198332424767",
       "name": "UltraBad",
-      "elo": 1405.0,
+      "elo": 1404.6,
       "source": "gtr",
-      "gtr_rank": 382,
-      "gtr_points": 51814
+      "gtr_rank": 383,
+      "gtr_points": 51805
     },
     {
       "steam_id": "76561197963251592",
@@ -17126,7 +17126,7 @@
     {
       "steam_id": "76561199048919798",
       "name": "DragonTacoSauce",
-      "elo": 1386.9,
+      "elo": 1386.8,
       "source": "gtr",
       "gtr_rank": 445,
       "gtr_points": 26373
@@ -17382,7 +17382,7 @@
     {
       "steam_id": "76561198094177325",
       "name": "Victor ZambrOvosky",
-      "elo": 1376.7,
+      "elo": 1376.6,
       "source": "gtr",
       "gtr_rank": 485,
       "gtr_points": 12449
@@ -17430,7 +17430,7 @@
     {
       "steam_id": "76561198076530307",
       "name": "Shuffle21",
-      "elo": 1375.0,
+      "elo": 1374.9,
       "source": "gtr",
       "gtr_rank": 492,
       "gtr_points": 9709
@@ -17470,7 +17470,7 @@
     {
       "steam_id": "76561199040660636",
       "name": "CrystalmASH",
-      "elo": 1373.8,
+      "elo": 1373.7,
       "source": "gtr",
       "gtr_rank": 497,
       "gtr_points": 7917
@@ -17582,7 +17582,7 @@
     {
       "steam_id": "76561198334296309",
       "name": "inglehiemer",
-      "elo": 1368.9,
+      "elo": 1368.8,
       "source": "gtr",
       "gtr_rank": 518,
       "gtr_points": 2862
@@ -17638,7 +17638,7 @@
     {
       "steam_id": "76561198314238400",
       "name": "RyuTurtle",
-      "elo": 1367.3,
+      "elo": 1367.2,
       "source": "gtr",
       "gtr_rank": 525,
       "gtr_points": 1959
@@ -17670,7 +17670,7 @@
     {
       "steam_id": "76561198024086963",
       "name": "Andy",
-      "elo": 1366.4,
+      "elo": 1366.3,
       "source": "gtr",
       "gtr_rank": 529,
       "gtr_points": 1054
