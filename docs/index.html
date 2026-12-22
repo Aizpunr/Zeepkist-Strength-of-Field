@@ -216,6 +216,9 @@ tbody tr.inactive-row td:not(.detail) { opacity:0.55; }
 
 <script>
 let DATA = null;
+// Players shown in rankings and search. Entries with x:1 asked to be left out;
+// they stay in DATA.players so event result tables and ratings are unchanged.
+let RANKED = [];
 let EVENTS = null;
 let EVENT_LB = null;       // Map<evNum, [{sid, name, pos, after, before, delta}, ...] sorted by pos
 let VIEW = 'players';
@@ -279,7 +282,7 @@ function isInactive(p, refDateMs) {
 function render() {
   if (!DATA) return;
   const q = document.getElementById('search').value.toLowerCase().trim();
-  const maxGp = Math.max(...DATA.players.map(s => s.c));
+  const maxGp = Math.max(...RANKED.map(s => s.c));
   const threshold = Math.ceil(maxGp * 0.10);
   const refDateMs = Date.parse(EVENTS[EVENTS.length - 1].d);
   const sortFn = (a, b) => {
@@ -291,14 +294,14 @@ function render() {
     return SORT.dir * (av - bv);
   };
   // Active qualified players get the canonical leaderboard ranks.
-  const activeQual = DATA.players.filter(s => s.c >= threshold && !isInactive(s, refDateMs));
+  const activeQual = RANKED.filter(s => s.c >= threshold && !isInactive(s, refDateMs));
   activeQual.sort(sortFn);
   const rankBySid = new Map();
   activeQual.forEach((p, i) => rankBySid.set(p.sid, i + 1));
 
   // Idle view = active qualified only. Search = all players (any rank, active or not).
   const filtered = q
-    ? DATA.players.filter(s => s.n.toLowerCase().includes(q))
+    ? RANKED.filter(s => s.n.toLowerCase().includes(q))
     : activeQual;
   filtered.sort(sortFn);
 
@@ -648,9 +651,9 @@ function renderHistory() {
   const refDateMs = Date.parse(ev.d);
   const compColor = COMP_COLORS[ev.comp] || '#fff';
 
-  // Snapshot every player.
+  // Snapshot every ranked player.
   const snaps = [];
-  for (const p of DATA.players) {
+  for (const p of RANKED) {
     const s = snapshotAt(p, HIST_IDX);
     if (s) snaps.push(s);
   }
@@ -862,6 +865,7 @@ function eventDetailHtml(ev, lb) {
 
 fetch('allcompdata.json').then(r => r.json()).then(d => {
   DATA = d;
+  RANKED = d.players.filter(p => !p.x);
   EVENTS = d.events;
   buildEventLeaderboards();
   // History slider init

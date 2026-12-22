@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-22",
   "regression": {
     "form": "ELO = a + b * log(gtr_rank)",
-    "intercept": 2177.971,
-    "slope": -142.6154,
-    "r_squared": 0.7623,
-    "n_fit": 135,
-    "n_excluded": 50,
+    "intercept": 2194.3869,
+    "slope": -147.5723,
+    "r_squared": 0.7724,
+    "n_fit": 134,
+    "n_excluded": 46,
     "excluded_named": [
       "del gaming",
       "clycl",
@@ -15,14 +15,14 @@
     "min_cups_for_fit": 10,
     "fit_target": "COTD weighted ELO"
   },
-  "sof_divisor": 2054,
+  "sof_divisor": 2060,
   "players": [
     {
       "steam_id": "76561199024808939",
       "name": "Kernkob",
-      "elo": 2220.5,
+      "elo": 2227.2,
       "source": "cotd",
-      "cotd_cups": 114,
+      "cotd_cups": 115,
       "cotd_rank": 1
     },
     {
@@ -36,9 +36,9 @@
     {
       "steam_id": "76561199126724675",
       "name": "ZOMAN",
-      "elo": 2146.2,
+      "elo": 2152.6,
       "source": "cotd",
-      "cotd_cups": 119,
+      "cotd_cups": 120,
       "cotd_rank": 3
     },
     {
@@ -50,51 +50,51 @@
       "cotd_rank": 4
     },
     {
-      "steam_id": "76561198851912263",
-      "name": "Lexer",
-      "elo": 1976.3,
+      "steam_id": "76561198149636594",
+      "name": "Quickracer10",
+      "elo": 1987.8,
       "source": "cotd",
-      "cotd_cups": 181,
+      "cotd_cups": 122,
       "cotd_rank": 5
     },
     {
-      "steam_id": "76561198149636594",
-      "name": "Quickracer10",
-      "elo": 1975.0,
+      "steam_id": "76561198851912263",
+      "name": "Lexer",
+      "elo": 1971.5,
       "source": "cotd",
-      "cotd_cups": 121,
+      "cotd_cups": 182,
       "cotd_rank": 6
     },
     {
       "steam_id": "76561198081356099",
       "name": "Sandals",
-      "elo": 1950.8,
+      "elo": 1949.5,
       "source": "cotd",
-      "cotd_cups": 112,
+      "cotd_cups": 113,
       "cotd_rank": 7
     },
     {
       "steam_id": "76561198877428244",
       "name": "Sterben",
-      "elo": 1941.2,
+      "elo": 1936.5,
       "source": "cotd",
-      "cotd_cups": 35,
+      "cotd_cups": 36,
       "cotd_rank": 8
-    },
-    {
-      "steam_id": "76561198152852852",
-      "name": "JakeAdjacent",
-      "elo": 1917.6,
-      "source": "cotd",
-      "cotd_cups": 66,
-      "cotd_rank": 9
     },
     {
       "steam_id": "76561199448462477",
       "name": "microways",
-      "elo": 1912.9,
+      "elo": 1911.8,
       "source": "cotd",
-      "cotd_cups": 40,
+      "cotd_cups": 41,
+      "cotd_rank": 9
+    },
+    {
+      "steam_id": "76561198152852852",
+      "name": "JakeAdjacent",
+      "elo": 1906.7,
+      "source": "cotd",
+      "cotd_cups": 67,
       "cotd_rank": 10
     },
     {
@@ -116,9 +116,9 @@
     {
       "steam_id": "76561199590715014",
       "name": "Stick",
-      "elo": 1824.0,
+      "elo": 1816.5,
       "source": "cotd",
-      "cotd_cups": 66,
+      "cotd_cups": 67,
       "cotd_rank": 13
     },
     {
@@ -138,20 +138,28 @@
       "cotd_rank": 15
     },
     {
-      "steam_id": "76561198160604987",
-      "name": "Northwind/Noweki",
-      "elo": 1782.6,
-      "source": "cotd",
-      "cotd_cups": 65,
-      "cotd_rank": 16
-    },
-    {
       "steam_id": "76561198253679880",
       "name": "PandaMane",
       "elo": 1776.7,
       "source": "cotd",
       "cotd_cups": 72,
+      "cotd_rank": 16
+    },
+    {
+      "steam_id": "76561198212710700",
+      "name": "Minkus",
+      "elo": 1767.1,
+      "source": "cotd",
+      "cotd_cups": 34,
       "cotd_rank": 17
+    },
+    {
+      "steam_id": "76561198160604987",
+      "name": "Northwind/Noweki",
+      "elo": 1764.8,
+      "source": "cotd",
+      "cotd_cups": 66,
+      "cotd_rank": 18
     },
     {
       "steam_id": "76561198104372256",
@@ -159,15 +167,15 @@
       "elo": 1757.8,
       "source": "cotd",
       "cotd_cups": 15,
-      "cotd_rank": 18
+      "cotd_rank": 19
     },
     {
       "steam_id": "76561198865432343",
       "name": "MackCheesy",
-      "elo": 1753.5,
+      "elo": 1753.0,
       "source": "cotd",
-      "cotd_cups": 63,
-      "cotd_rank": 19
+      "cotd_cups": 64,
+      "cotd_rank": 20
     },
     {
       "steam_id": "76561198357858848",
@@ -175,14 +183,6 @@
       "elo": 1749.8,
       "source": "cotd",
       "cotd_cups": 29,
-      "cotd_rank": 20
-    },
-    {
-      "steam_id": "76561198212710700",
-      "name": "Minkus",
-      "elo": 1749.0,
-      "source": "cotd",
-      "cotd_cups": 33,
       "cotd_rank": 21
     },
     {
@@ -250,11 +250,11 @@
       "cotd_rank": 29
     },
     {
-      "steam_id": "76561199187327002",
-      "name": "Tommygaming",
-      "elo": 1702.5,
+      "steam_id": "76561199082360966",
+      "name": "B_ES",
+      "elo": 1702.6,
       "source": "cotd",
-      "cotd_cups": 66,
+      "cotd_cups": 21,
       "cotd_rank": 30
     },
     {
@@ -274,12 +274,28 @@
       "cotd_rank": 32
     },
     {
+      "steam_id": "76561199129302746",
+      "name": "brrryy",
+      "elo": 1699.9,
+      "source": "cotd",
+      "cotd_cups": 51,
+      "cotd_rank": 33
+    },
+    {
+      "steam_id": "76561199187327002",
+      "name": "Tommygaming",
+      "elo": 1696.9,
+      "source": "cotd",
+      "cotd_cups": 67,
+      "cotd_rank": 34
+    },
+    {
       "steam_id": "76561198357638671",
       "name": "Murrl",
       "elo": 1693.1,
       "source": "cotd",
       "cotd_cups": 32,
-      "cotd_rank": 33
+      "cotd_rank": 35
     },
     {
       "steam_id": "76561199733601754",
@@ -287,23 +303,15 @@
       "elo": 1692.6,
       "source": "cotd",
       "cotd_cups": 13,
-      "cotd_rank": 34
+      "cotd_rank": 36
     },
     {
       "steam_id": "76561198159073318",
       "name": "GuAlexItar",
-      "elo": 1690.8,
+      "elo": 1682.6,
       "source": "cotd",
-      "cotd_cups": 133,
-      "cotd_rank": 35
-    },
-    {
-      "steam_id": "76561199082360966",
-      "name": "B_ES",
-      "elo": 1683.8,
-      "source": "cotd",
-      "cotd_cups": 20,
-      "cotd_rank": 36
+      "cotd_cups": 134,
+      "cotd_rank": 37
     },
     {
       "steam_id": "76561199498272376",
@@ -311,7 +319,7 @@
       "elo": 1682.0,
       "source": "cotd",
       "cotd_cups": 32,
-      "cotd_rank": 37
+      "cotd_rank": 38
     },
     {
       "steam_id": "76561199644142984",
@@ -319,14 +327,6 @@
       "elo": 1680.0,
       "source": "cotd",
       "cotd_cups": 4,
-      "cotd_rank": 38
-    },
-    {
-      "steam_id": "76561199129302746",
-      "name": "brrryy",
-      "elo": 1679.2,
-      "source": "cotd",
-      "cotd_cups": 50,
       "cotd_rank": 39
     },
     {
@@ -426,19 +426,19 @@
       "cotd_rank": 51
     },
     {
+      "steam_id": "76561198091849339",
+      "name": "Hi Im Yolo",
+      "elo": 1617.5,
+      "source": "cotd",
+      "cotd_cups": 109,
+      "cotd_rank": 52
+    },
+    {
       "steam_id": "76561199109206781",
       "name": "ping",
       "elo": 1616.8,
       "source": "cotd",
       "cotd_cups": 75,
-      "cotd_rank": 52
-    },
-    {
-      "steam_id": "76561198091849339",
-      "name": "Hi Im Yolo",
-      "elo": 1615.9,
-      "source": "cotd",
-      "cotd_cups": 108,
       "cotd_rank": 53
     },
     {
@@ -482,12 +482,20 @@
       "cotd_rank": 58
     },
     {
+      "steam_id": "76561198783865251",
+      "name": "del gaming",
+      "elo": 1598.0,
+      "source": "cotd",
+      "cotd_cups": 2,
+      "cotd_rank": 59
+    },
+    {
       "steam_id": "76561199051019898",
       "name": "Mr. Hubub",
       "elo": 1582.9,
       "source": "cotd",
       "cotd_cups": 12,
-      "cotd_rank": 59
+      "cotd_rank": 60
     },
     {
       "steam_id": "76561198454611931",
@@ -495,14 +503,6 @@
       "elo": 1581.5,
       "source": "cotd",
       "cotd_cups": 12,
-      "cotd_rank": 60
-    },
-    {
-      "steam_id": "76561198783865251",
-      "name": "del gaming",
-      "elo": 1580.9,
-      "source": "cotd",
-      "cotd_cups": 1,
       "cotd_rank": 61
     },
     {
@@ -514,20 +514,12 @@
       "cotd_rank": 62
     },
     {
-      "steam_id": "76561198714739796",
-      "name": "PulchritudinousPlum",
-      "elo": 1575.4,
-      "source": "cotd",
-      "cotd_cups": 1,
-      "cotd_rank": 63
-    },
-    {
       "steam_id": "76561199380118922",
       "name": "Victor",
       "elo": 1574.6,
       "source": "cotd",
       "cotd_cups": 15,
-      "cotd_rank": 64
+      "cotd_rank": 63
     },
     {
       "steam_id": "76561198181691229",
@@ -535,6 +527,14 @@
       "elo": 1573.6,
       "source": "cotd",
       "cotd_cups": 37,
+      "cotd_rank": 64
+    },
+    {
+      "steam_id": "76561198714739796",
+      "name": "PulchritudinousPlum",
+      "elo": 1573.2,
+      "source": "cotd",
+      "cotd_cups": 2,
       "cotd_rank": 65
     },
     {
@@ -578,20 +578,12 @@
       "cotd_rank": 70
     },
     {
-      "steam_id": "76561198047403251",
-      "name": "St Nicholas",
-      "elo": 1563.6,
-      "source": "cotd",
-      "cotd_cups": 148,
-      "cotd_rank": 71
-    },
-    {
       "steam_id": "76561198213715297",
       "name": "stindt",
       "elo": 1561.9,
       "source": "cotd",
       "cotd_cups": 30,
-      "cotd_rank": 72
+      "cotd_rank": 71
     },
     {
       "steam_id": "76561198072912743",
@@ -599,6 +591,14 @@
       "elo": 1558.4,
       "source": "cotd",
       "cotd_cups": 17,
+      "cotd_rank": 72
+    },
+    {
+      "steam_id": "76561198047403251",
+      "name": "St Nicholas",
+      "elo": 1557.5,
+      "source": "cotd",
+      "cotd_cups": 149,
       "cotd_rank": 73
     },
     {
@@ -690,19 +690,19 @@
       "cotd_rank": 87
     },
     {
-      "steam_id": "76561197980151170",
-      "name": "Shadynook",
-      "elo": 1525.6,
-      "source": "cotd",
-      "cotd_cups": 100,
-      "cotd_rank": 88
-    },
-    {
       "steam_id": "76561199292634733",
       "name": "Zodiak",
       "elo": 1525.6,
       "source": "cotd",
       "cotd_cups": 37,
+      "cotd_rank": 88
+    },
+    {
+      "steam_id": "76561198126038296",
+      "name": "Noxitu",
+      "elo": 1524.8,
+      "source": "cotd",
+      "cotd_cups": 93,
       "cotd_rank": 89
     },
     {
@@ -714,19 +714,19 @@
       "cotd_rank": 91
     },
     {
+      "steam_id": "76561197980151170",
+      "name": "Shadynook",
+      "elo": 1520.6,
+      "source": "cotd",
+      "cotd_cups": 101,
+      "cotd_rank": 92
+    },
+    {
       "steam_id": "76561198149810833",
       "name": "ferinine",
       "elo": 1518.9,
       "source": "cotd",
       "cotd_cups": 58,
-      "cotd_rank": 92
-    },
-    {
-      "steam_id": "76561198126038296",
-      "name": "Noxitu",
-      "elo": 1518.1,
-      "source": "cotd",
-      "cotd_cups": 92,
       "cotd_rank": 93
     },
     {
@@ -802,19 +802,19 @@
       "cotd_rank": 105
     },
     {
+      "steam_id": "76561198879588467",
+      "name": "Mr Croc",
+      "elo": 1505.2,
+      "source": "cotd",
+      "cotd_cups": 12,
+      "cotd_rank": 106
+    },
+    {
       "steam_id": "76561198259463003",
       "name": "R0nanC",
       "elo": 1504.0,
       "source": "cotd",
       "cotd_cups": 96,
-      "cotd_rank": 106
-    },
-    {
-      "steam_id": "76561198879588467",
-      "name": "Mr Croc",
-      "elo": 1503.9,
-      "source": "cotd",
-      "cotd_cups": 11,
       "cotd_rank": 107
     },
     {
@@ -842,12 +842,20 @@
       "cotd_rank": 110
     },
     {
+      "steam_id": "76561198056113005",
+      "name": "Six",
+      "elo": 1501.5,
+      "source": "cotd",
+      "cotd_cups": 54,
+      "cotd_rank": 111
+    },
+    {
       "steam_id": "76561198111674880",
       "name": "a_random_tumbleweed",
       "elo": 1501.4,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 111
+      "cotd_rank": 112
     },
     {
       "steam_id": "76561198834019863",
@@ -855,14 +863,6 @@
       "elo": 1499.0,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 112
-    },
-    {
-      "steam_id": "76561198056113005",
-      "name": "Six",
-      "elo": 1498.5,
-      "source": "cotd",
-      "cotd_cups": 53,
       "cotd_rank": 113
     },
     {
@@ -898,12 +898,20 @@
       "cotd_rank": 117
     },
     {
+      "steam_id": "76561198428660617",
+      "name": "BB_Benji",
+      "elo": 1496.9,
+      "source": "cotd",
+      "cotd_cups": 5,
+      "cotd_rank": 118
+    },
+    {
       "steam_id": "76561198245799392",
       "name": "Bram2323",
       "elo": 1496.8,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 118
+      "cotd_rank": 119
     },
     {
       "steam_id": "76561198035400760",
@@ -911,7 +919,7 @@
       "elo": 1496.0,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 119
+      "cotd_rank": 120
     },
     {
       "steam_id": "76561199005549942",
@@ -919,7 +927,7 @@
       "elo": 1495.3,
       "source": "cotd",
       "cotd_cups": 12,
-      "cotd_rank": 120
+      "cotd_rank": 121
     },
     {
       "steam_id": "76561198114668349",
@@ -927,7 +935,7 @@
       "elo": 1495.0,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 121
+      "cotd_rank": 122
     },
     {
       "steam_id": "76561198051058993",
@@ -935,7 +943,7 @@
       "elo": 1491.0,
       "source": "cotd",
       "cotd_cups": 14,
-      "cotd_rank": 123
+      "cotd_rank": 124
     },
     {
       "steam_id": "76561199053404858",
@@ -943,7 +951,7 @@
       "elo": 1490.9,
       "source": "cotd",
       "cotd_cups": 10,
-      "cotd_rank": 124
+      "cotd_rank": 125
     },
     {
       "steam_id": "76561198859311447",
@@ -951,7 +959,7 @@
       "elo": 1489.1,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 125
+      "cotd_rank": 126
     },
     {
       "steam_id": "76561198016904215",
@@ -959,7 +967,7 @@
       "elo": 1488.7,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 126
+      "cotd_rank": 127
     },
     {
       "steam_id": "76561198262438672",
@@ -967,7 +975,15 @@
       "elo": 1488.3,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 127
+      "cotd_rank": 128
+    },
+    {
+      "steam_id": "76561198103955123",
+      "name": "IronDragon111000",
+      "elo": 1486.2,
+      "source": "cotd",
+      "cotd_cups": 20,
+      "cotd_rank": 129
     },
     {
       "steam_id": "76561199756332058",
@@ -975,7 +991,7 @@
       "elo": 1485.3,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 128
+      "cotd_rank": 130
     },
     {
       "steam_id": "76561198250994428",
@@ -983,7 +999,7 @@
       "elo": 1484.8,
       "source": "cotd",
       "cotd_cups": 12,
-      "cotd_rank": 129
+      "cotd_rank": 131
     },
     {
       "steam_id": "76561198048871045",
@@ -991,7 +1007,7 @@
       "elo": 1484.4,
       "source": "cotd",
       "cotd_cups": 15,
-      "cotd_rank": 130
+      "cotd_rank": 132
     },
     {
       "steam_id": "76561197970830160",
@@ -999,7 +1015,7 @@
       "elo": 1483.6,
       "source": "cotd",
       "cotd_cups": 9,
-      "cotd_rank": 131
+      "cotd_rank": 133
     },
     {
       "steam_id": "76561199133892176",
@@ -1007,7 +1023,7 @@
       "elo": 1483.4,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 132
+      "cotd_rank": 134
     },
     {
       "steam_id": "76561198046077557",
@@ -1015,7 +1031,7 @@
       "elo": 1482.9,
       "source": "cotd",
       "cotd_cups": 12,
-      "cotd_rank": 133
+      "cotd_rank": 135
     },
     {
       "steam_id": "76561198090520987",
@@ -1023,7 +1039,7 @@
       "elo": 1481.6,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 134
+      "cotd_rank": 136
     },
     {
       "steam_id": "76561198315900248",
@@ -1031,15 +1047,7 @@
       "elo": 1481.4,
       "source": "cotd",
       "cotd_cups": 11,
-      "cotd_rank": 135
-    },
-    {
-      "steam_id": "76561198103955123",
-      "name": "IronDragon111000",
-      "elo": 1480.9,
-      "source": "cotd",
-      "cotd_cups": 19,
-      "cotd_rank": 136
+      "cotd_rank": 137
     },
     {
       "steam_id": "76561198294578216",
@@ -1047,7 +1055,7 @@
       "elo": 1479.2,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 137
+      "cotd_rank": 138
     },
     {
       "steam_id": "76561199523936149",
@@ -1055,7 +1063,7 @@
       "elo": 1479.2,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 138
+      "cotd_rank": 139
     },
     {
       "steam_id": "76561198855781617",
@@ -1063,7 +1071,7 @@
       "elo": 1479.1,
       "source": "cotd",
       "cotd_cups": 21,
-      "cotd_rank": 139
+      "cotd_rank": 140
     },
     {
       "steam_id": "76561198112082391",
@@ -1071,7 +1079,7 @@
       "elo": 1478.2,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 140
+      "cotd_rank": 141
     },
     {
       "steam_id": "76561198081686672",
@@ -1079,7 +1087,7 @@
       "elo": 1477.9,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 141
+      "cotd_rank": 142
     },
     {
       "steam_id": "76561198299114586",
@@ -1087,7 +1095,7 @@
       "elo": 1477.4,
       "source": "cotd",
       "cotd_cups": 42,
-      "cotd_rank": 142
+      "cotd_rank": 143
     },
     {
       "steam_id": "76561197965180640",
@@ -1095,15 +1103,7 @@
       "elo": 1476.6,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 143
-    },
-    {
-      "steam_id": "76561198846673916",
-      "name": "Matic_D",
-      "elo": 1475.2,
-      "source": "cotd",
-      "cotd_cups": 71,
-      "cotd_rank": 145
+      "cotd_rank": 144
     },
     {
       "steam_id": "76561199046555647",
@@ -1122,12 +1122,20 @@
       "cotd_rank": 147
     },
     {
+      "steam_id": "76561198846673916",
+      "name": "Matic_D",
+      "elo": 1473.0,
+      "source": "cotd",
+      "cotd_cups": 72,
+      "cotd_rank": 148
+    },
+    {
       "steam_id": "76561198383339808",
       "name": "Emotional*******Pickle",
       "elo": 1472.6,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 148
+      "cotd_rank": 149
     },
     {
       "steam_id": "76561199818782996",
@@ -1135,7 +1143,7 @@
       "elo": 1471.4,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 149
+      "cotd_rank": 150
     },
     {
       "steam_id": "76561198838593572",
@@ -1143,14 +1151,6 @@
       "elo": 1470.9,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 151
-    },
-    {
-      "steam_id": "76561197961191126",
-      "name": "alpa",
-      "elo": 1470.8,
-      "source": "cotd",
-      "cotd_cups": 33,
       "cotd_rank": 152
     },
     {
@@ -1170,12 +1170,20 @@
       "cotd_rank": 154
     },
     {
+      "steam_id": "76561197961191126",
+      "name": "alpa",
+      "elo": 1466.1,
+      "source": "cotd",
+      "cotd_cups": 34,
+      "cotd_rank": 156
+    },
+    {
       "steam_id": "76561198068650664",
       "name": "Romans138",
       "elo": 1465.9,
       "source": "cotd",
       "cotd_cups": 17,
-      "cotd_rank": 156
+      "cotd_rank": 157
     },
     {
       "steam_id": "76561199138381808",
@@ -1183,7 +1191,7 @@
       "elo": 1465.6,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 157
+      "cotd_rank": 158
     },
     {
       "steam_id": "76561198076742263",
@@ -1191,7 +1199,7 @@
       "elo": 1465.6,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 158
+      "cotd_rank": 159
     },
     {
       "steam_id": "76561198177623035",
@@ -1199,7 +1207,7 @@
       "elo": 1465.6,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 159
+      "cotd_rank": 160
     },
     {
       "steam_id": "76561198099754101",
@@ -1207,7 +1215,7 @@
       "elo": 1465.3,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 161
+      "cotd_rank": 162
     },
     {
       "steam_id": "76561198083300332",
@@ -1215,7 +1223,7 @@
       "elo": 1464.6,
       "source": "cotd",
       "cotd_cups": 46,
-      "cotd_rank": 163
+      "cotd_rank": 164
     },
     {
       "steam_id": "76561198068166465",
@@ -1223,7 +1231,7 @@
       "elo": 1464.0,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 164
+      "cotd_rank": 165
     },
     {
       "steam_id": "76561198050905081",
@@ -1231,7 +1239,7 @@
       "elo": 1462.6,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 166
+      "cotd_rank": 167
     },
     {
       "steam_id": "76561197978703963",
@@ -1239,7 +1247,7 @@
       "elo": 1462.1,
       "source": "cotd",
       "cotd_cups": 9,
-      "cotd_rank": 167
+      "cotd_rank": 168
     },
     {
       "steam_id": "76561198047727266",
@@ -1247,7 +1255,7 @@
       "elo": 1462.0,
       "source": "cotd",
       "cotd_cups": 9,
-      "cotd_rank": 168
+      "cotd_rank": 169
     },
     {
       "steam_id": "76561198043268277",
@@ -1255,7 +1263,7 @@
       "elo": 1461.7,
       "source": "cotd",
       "cotd_cups": 19,
-      "cotd_rank": 169
+      "cotd_rank": 170
     },
     {
       "steam_id": "76561197962913845",
@@ -1263,7 +1271,7 @@
       "elo": 1461.2,
       "source": "cotd",
       "cotd_cups": 5,
-      "cotd_rank": 170
+      "cotd_rank": 171
     },
     {
       "steam_id": "76561199242599801",
@@ -1271,7 +1279,7 @@
       "elo": 1460.7,
       "source": "cotd",
       "cotd_cups": 17,
-      "cotd_rank": 171
+      "cotd_rank": 172
     },
     {
       "steam_id": "76561198041670380",
@@ -1279,7 +1287,7 @@
       "elo": 1460.3,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 173
+      "cotd_rank": 174
     },
     {
       "steam_id": "76561198074584552",
@@ -1287,15 +1295,7 @@
       "elo": 1460.3,
       "source": "cotd",
       "cotd_cups": 10,
-      "cotd_rank": 174
-    },
-    {
-      "steam_id": "76561198136572067",
-      "name": "Tudge Boat",
-      "elo": 1458.3,
-      "source": "cotd",
-      "cotd_cups": 38,
-      "cotd_rank": 176
+      "cotd_rank": 175
     },
     {
       "steam_id": "76561198035417931",
@@ -1394,11 +1394,11 @@
       "cotd_rank": 189
     },
     {
-      "steam_id": "76561198364662649",
-      "name": "Heart-TGV",
-      "elo": 1453.8,
+      "steam_id": "76561198136572067",
+      "name": "Tudge Boat",
+      "elo": 1453.1,
       "source": "cotd",
-      "cotd_cups": 32,
+      "cotd_cups": 39,
       "cotd_rank": 190
     },
     {
@@ -1418,12 +1418,20 @@
       "cotd_rank": 192
     },
     {
+      "steam_id": "76561198364662649",
+      "name": "Heart-TGV",
+      "elo": 1451.4,
+      "source": "cotd",
+      "cotd_cups": 33,
+      "cotd_rank": 193
+    },
+    {
       "steam_id": "76561198159335356",
       "name": "Microknigh7",
       "elo": 1451.2,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 194
+      "cotd_rank": 195
     },
     {
       "steam_id": "76561198046718407",
@@ -1431,7 +1439,7 @@
       "elo": 1451.0,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 195
+      "cotd_rank": 196
     },
     {
       "steam_id": "76561198089612272",
@@ -1439,7 +1447,7 @@
       "elo": 1451.0,
       "source": "cotd",
       "cotd_cups": 10,
-      "cotd_rank": 196
+      "cotd_rank": 197
     },
     {
       "steam_id": "76561197972536476",
@@ -1447,7 +1455,7 @@
       "elo": 1450.3,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 197
+      "cotd_rank": 198
     },
     {
       "steam_id": "76561198176178279",
@@ -1455,7 +1463,7 @@
       "elo": 1450.1,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 198
+      "cotd_rank": 199
     },
     {
       "steam_id": "76561198239881084",
@@ -1463,7 +1471,7 @@
       "elo": 1450.1,
       "source": "cotd",
       "cotd_cups": 13,
-      "cotd_rank": 199
+      "cotd_rank": 200
     },
     {
       "steam_id": "76561198156460805",
@@ -1471,7 +1479,15 @@
       "elo": 1449.6,
       "source": "cotd",
       "cotd_cups": 58,
-      "cotd_rank": 200
+      "cotd_rank": 201
+    },
+    {
+      "steam_id": "76561197972890120",
+      "name": "aizpun",
+      "elo": 1448.9,
+      "source": "cotd",
+      "cotd_cups": 45,
+      "cotd_rank": 202
     },
     {
       "steam_id": "76561197996376845",
@@ -1479,15 +1495,7 @@
       "elo": 1448.6,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 201
-    },
-    {
-      "steam_id": "76561199021595055",
-      "name": "That Weird Guy",
-      "elo": 1448.5,
-      "source": "cotd",
-      "cotd_cups": 10,
-      "cotd_rank": 202
+      "cotd_rank": 203
     },
     {
       "steam_id": "76561198360335411",
@@ -1495,7 +1503,7 @@
       "elo": 1447.0,
       "source": "cotd",
       "cotd_cups": 9,
-      "cotd_rank": 205
+      "cotd_rank": 206
     },
     {
       "steam_id": "76561199807320700",
@@ -1503,7 +1511,7 @@
       "elo": 1446.4,
       "source": "cotd",
       "cotd_cups": 15,
-      "cotd_rank": 206
+      "cotd_rank": 207
     },
     {
       "steam_id": "76561199472626759",
@@ -1511,7 +1519,7 @@
       "elo": 1446.3,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 207
+      "cotd_rank": 208
     },
     {
       "steam_id": "76561198097442190",
@@ -1519,15 +1527,7 @@
       "elo": 1446.3,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 208
-    },
-    {
-      "steam_id": "76561197972890120",
-      "name": "aizpun",
-      "elo": 1445.0,
-      "source": "cotd",
-      "cotd_cups": 44,
-      "cotd_rank": 210
+      "cotd_rank": 209
     },
     {
       "steam_id": "76561198009984689",
@@ -1546,12 +1546,20 @@
       "cotd_rank": 212
     },
     {
+      "steam_id": "76561199021595055",
+      "name": "That Weird Guy",
+      "elo": 1441.9,
+      "source": "cotd",
+      "cotd_cups": 11,
+      "cotd_rank": 213
+    },
+    {
       "steam_id": "76561199002720572",
       "name": "vortex",
       "elo": 1440.8,
       "source": "cotd",
       "cotd_cups": 13,
-      "cotd_rank": 213
+      "cotd_rank": 214
     },
     {
       "steam_id": "76561198988960546",
@@ -1559,7 +1567,7 @@
       "elo": 1439.8,
       "source": "cotd",
       "cotd_cups": 7,
-      "cotd_rank": 214
+      "cotd_rank": 215
     },
     {
       "steam_id": "76561198008859132",
@@ -1567,7 +1575,7 @@
       "elo": 1439.8,
       "source": "cotd",
       "cotd_cups": 88,
-      "cotd_rank": 215
+      "cotd_rank": 216
     },
     {
       "steam_id": "76561199360837963",
@@ -1575,7 +1583,7 @@
       "elo": 1439.5,
       "source": "cotd",
       "cotd_cups": 8,
-      "cotd_rank": 216
+      "cotd_rank": 217
     },
     {
       "steam_id": "76561197993793009",
@@ -1583,20 +1591,12 @@
       "elo": 1437.7,
       "source": "cotd",
       "cotd_cups": 9,
-      "cotd_rank": 217
+      "cotd_rank": 218
     },
     {
       "steam_id": "76561198102906572",
       "name": "lucanakin",
       "elo": 1436.8,
-      "source": "cotd",
-      "cotd_cups": 12,
-      "cotd_rank": 218
-    },
-    {
-      "steam_id": "76561198025387250",
-      "name": "[bad]kkincaid97",
-      "elo": 1433.7,
       "source": "cotd",
       "cotd_cups": 12,
       "cotd_rank": 219
@@ -1610,19 +1610,19 @@
       "cotd_rank": 220
     },
     {
-      "steam_id": "76561198114267944",
-      "name": "Reamerad",
-      "elo": 1432.1,
-      "source": "cotd",
-      "cotd_cups": 25,
-      "cotd_rank": 221
-    },
-    {
       "steam_id": "76561198131756122",
       "name": "FINSTER83",
       "elo": 1431.5,
       "source": "cotd",
       "cotd_cups": 50,
+      "cotd_rank": 221
+    },
+    {
+      "steam_id": "76561198025387250",
+      "name": "[bad]kkincaid97",
+      "elo": 1430.3,
+      "source": "cotd",
+      "cotd_cups": 13,
       "cotd_rank": 222
     },
     {
@@ -1650,28 +1650,36 @@
       "cotd_rank": 225
     },
     {
+      "steam_id": "76561198114267944",
+      "name": "Reamerad",
+      "elo": 1427.3,
+      "source": "cotd",
+      "cotd_cups": 26,
+      "cotd_rank": 226
+    },
+    {
       "steam_id": "76561198093160301",
       "name": "Hellmet",
       "elo": 1426.3,
       "source": "cotd",
       "cotd_cups": 18,
-      "cotd_rank": 226
-    },
-    {
-      "steam_id": "76561198287630337",
-      "name": "SuperHeavy",
-      "elo": 1423.9,
-      "source": "cotd",
-      "cotd_cups": 27,
       "cotd_rank": 227
     },
     {
       "steam_id": "76561198758353504",
       "name": "M4DSCOTSM4N",
-      "elo": 1420.7,
+      "elo": 1420.3,
       "source": "cotd",
-      "cotd_cups": 23,
+      "cotd_cups": 24,
       "cotd_rank": 228
+    },
+    {
+      "steam_id": "76561198287630337",
+      "name": "SuperHeavy",
+      "elo": 1418.6,
+      "source": "cotd",
+      "cotd_cups": 28,
+      "cotd_rank": 229
     },
     {
       "steam_id": "76561198096236961",
@@ -1679,7 +1687,7 @@
       "elo": 1413.8,
       "source": "cotd",
       "cotd_cups": 20,
-      "cotd_rank": 229
+      "cotd_rank": 230
     },
     {
       "steam_id": "76561199218214543",
@@ -1687,7 +1695,7 @@
       "elo": 1413.3,
       "source": "cotd",
       "cotd_cups": 93,
-      "cotd_rank": 230
+      "cotd_rank": 231
     },
     {
       "steam_id": "76561198388963758",
@@ -1695,7 +1703,7 @@
       "elo": 1410.4,
       "source": "cotd",
       "cotd_cups": 15,
-      "cotd_rank": 231
+      "cotd_rank": 232
     },
     {
       "steam_id": "76561198374140179",
@@ -1703,7 +1711,7 @@
       "elo": 1409.9,
       "source": "cotd",
       "cotd_cups": 6,
-      "cotd_rank": 232
+      "cotd_rank": 233
     },
     {
       "steam_id": "76561198169339323",
@@ -1711,7 +1719,7 @@
       "elo": 1406.0,
       "source": "cotd",
       "cotd_cups": 39,
-      "cotd_rank": 234
+      "cotd_rank": 235
     },
     {
       "steam_id": "76561199589394762",
@@ -1719,14 +1727,6 @@
       "elo": 1401.1,
       "source": "cotd",
       "cotd_cups": 19,
-      "cotd_rank": 235
-    },
-    {
-      "steam_id": "76561198748988602",
-      "name": "BrickEdwards",
-      "elo": 1388.4,
-      "source": "cotd",
-      "cotd_cups": 45,
       "cotd_rank": 236
     },
     {
@@ -1738,43 +1738,43 @@
       "cotd_rank": 237
     },
     {
+      "steam_id": "76561198748988602",
+      "name": "BrickEdwards",
+      "elo": 1386.4,
+      "source": "cotd",
+      "cotd_cups": 46,
+      "cotd_rank": 238
+    },
+    {
       "steam_id": "76561198098720057",
       "name": "bunzen",
       "elo": 1383.0,
       "source": "cotd",
       "cotd_cups": 22,
-      "cotd_rank": 238
+      "cotd_rank": 239
     },
     {
       "steam_id": "76561198305054806",
       "name": "wokonbike",
-      "elo": 1378.8,
+      "elo": 1379.9,
       "source": "cotd",
-      "cotd_cups": 48,
-      "cotd_rank": 239
+      "cotd_cups": 49,
+      "cotd_rank": 240
     },
     {
       "steam_id": "76561198111366624",
       "name": "Zeus",
-      "elo": 1369.0,
+      "elo": 1378.4,
       "source": "cotd",
-      "cotd_cups": 42,
-      "cotd_rank": 240
+      "cotd_cups": 43,
+      "cotd_rank": 241
     },
     {
       "steam_id": "76561198027102099",
       "name": "Fly8oy",
-      "elo": 1356.5,
+      "elo": 1353.1,
       "source": "cotd",
-      "cotd_cups": 38,
-      "cotd_rank": 241
-    },
-    {
-      "steam_id": "76561198010296962",
-      "name": "timesprout",
-      "elo": 1354.4,
-      "source": "cotd",
-      "cotd_cups": 37,
+      "cotd_cups": 39,
       "cotd_rank": 242
     },
     {
@@ -1786,12 +1786,20 @@
       "cotd_rank": 243
     },
     {
+      "steam_id": "76561198010296962",
+      "name": "timesprout",
+      "elo": 1350.0,
+      "source": "cotd",
+      "cotd_cups": 38,
+      "cotd_rank": 244
+    },
+    {
       "steam_id": "76561197963702040",
       "name": "Chinpokomon",
       "elo": 1323.6,
       "source": "cotd",
       "cotd_cups": 81,
-      "cotd_rank": 244
+      "cotd_rank": 245
     },
     {
       "steam_id": "76561198091994639",
@@ -1799,7 +1807,7 @@
       "elo": 1318.0,
       "source": "cotd",
       "cotd_cups": 50,
-      "cotd_rank": 245
+      "cotd_rank": 246
     },
     {
       "steam_id": "76561199803833690",
@@ -1807,7 +1815,7 @@
       "elo": 1313.2,
       "source": "cotd",
       "cotd_cups": 57,
-      "cotd_rank": 246
+      "cotd_rank": 247
     },
     {
       "steam_id": "76561198123464287",
@@ -1815,7 +1823,7 @@
       "elo": 1311.2,
       "source": "cotd",
       "cotd_cups": 65,
-      "cotd_rank": 247
+      "cotd_rank": 248
     },
     {
       "steam_id": "76561199552333329",
@@ -1823,7 +1831,7 @@
       "elo": 1279.3,
       "source": "cotd",
       "cotd_cups": 40,
-      "cotd_rank": 248
+      "cotd_rank": 249
     },
     {
       "steam_id": "76561198201628170",
@@ -1831,2846 +1839,2758 @@
       "elo": 1271.5,
       "source": "cotd",
       "cotd_cups": 48,
-      "cotd_rank": 249
+      "cotd_rank": 250
     },
     {
       "steam_id": "76561199366940380",
       "name": "Clowny",
-      "elo": 1638.3,
+      "elo": 1635.9,
       "source": "gtr",
       "gtr_rank": 44,
-      "gtr_points": 129640
+      "gtr_points": 130596
     },
     {
       "steam_id": "76561198000593151",
       "name": "Triton",
-      "elo": 1560.3,
+      "elo": 1559.2,
       "source": "gtr",
-      "gtr_rank": 76,
-      "gtr_points": 121140
+      "gtr_rank": 74,
+      "gtr_points": 120964
     },
     {
       "steam_id": "76561197996506229",
       "name": "felix",
-      "elo": 1547.8,
+      "elo": 1551.5,
       "source": "gtr",
-      "gtr_rank": 83,
-      "gtr_points": 116086
+      "gtr_rank": 78,
+      "gtr_points": 117106
     },
     {
       "steam_id": "76561198015736943",
       "name": "Drunkshinobi",
-      "elo": 1542.7,
+      "elo": 1544.1,
       "source": "gtr",
-      "gtr_rank": 86,
-      "gtr_points": 115024
+      "gtr_rank": 82,
+      "gtr_points": 115962
     },
     {
       "steam_id": "76561198934033785",
       "name": "OgelGames",
-      "elo": 1541.1,
+      "elo": 1538.8,
       "source": "gtr",
-      "gtr_rank": 87,
-      "gtr_points": 114946
+      "gtr_rank": 85,
+      "gtr_points": 115442
     },
     {
       "steam_id": "76561198167592418",
       "name": "GazBond",
-      "elo": 1537.8,
+      "elo": 1535.3,
       "source": "gtr",
-      "gtr_rank": 89,
-      "gtr_points": 114601
+      "gtr_rank": 87,
+      "gtr_points": 114762
     },
     {
       "steam_id": "76561198040861578",
-      "name": "wunderBarr",
-      "elo": 1536.2,
+      "name": "[WNTR]wunderBarr",
+      "elo": 1533.7,
       "source": "gtr",
-      "gtr_rank": 90,
-      "gtr_points": 114395
+      "gtr_rank": 88,
+      "gtr_points": 114710
     },
     {
       "steam_id": "76561199084192569",
       "name": "SKULL00",
-      "elo": 1533.1,
+      "elo": 1532.0,
       "source": "gtr",
-      "gtr_rank": 92,
-      "gtr_points": 113560
+      "gtr_rank": 89,
+      "gtr_points": 113686
     },
     {
       "steam_id": "76561198364836379",
       "name": "[TBD]Arctic_XpERt",
-      "elo": 1525.5,
+      "elo": 1519.3,
       "source": "gtr",
       "gtr_rank": 97,
-      "gtr_points": 111885
+      "gtr_points": 111715
     },
     {
       "steam_id": "76561198305626875",
-      "name": "[UwU]Vei bean",
-      "elo": 1522.6,
+      "name": "Vei bean",
+      "elo": 1517.8,
       "source": "gtr",
-      "gtr_rank": 99,
-      "gtr_points": 111716
-    },
-    {
-      "steam_id": "76561198428660617",
-      "name": "BB_Benji",
-      "elo": 1517.0,
-      "source": "gtr",
-      "gtr_rank": 103,
-      "gtr_points": 110961
+      "gtr_rank": 98,
+      "gtr_points": 111711
     },
     {
       "steam_id": "76561198080117545",
       "name": "AnIntenseMoist",
-      "elo": 1515.6,
+      "elo": 1514.8,
       "source": "gtr",
-      "gtr_rank": 104,
-      "gtr_points": 110826
+      "gtr_rank": 100,
+      "gtr_points": 111021
     },
     {
       "steam_id": "76561198093513150",
       "name": "[CSC]CantFindTheSky",
-      "elo": 1512.9,
+      "elo": 1510.4,
       "source": "gtr",
-      "gtr_rank": 106,
-      "gtr_points": 110087
-    },
-    {
-      "steam_id": "76561199144056798",
-      "name": "ArmchairPolymath",
-      "elo": 1507.6,
-      "source": "gtr",
-      "gtr_rank": 110,
-      "gtr_points": 108618
+      "gtr_rank": 103,
+      "gtr_points": 110203
     },
     {
       "steam_id": "76561198070584839",
       "name": "SuperSamio",
-      "elo": 1502.5,
+      "elo": 1503.4,
       "source": "gtr",
-      "gtr_rank": 114,
-      "gtr_points": 107100
+      "gtr_rank": 108,
+      "gtr_points": 108517
+    },
+    {
+      "steam_id": "76561199144056798",
+      "name": "ArmchairPolymath",
+      "elo": 1502.1,
+      "source": "gtr",
+      "gtr_rank": 109,
+      "gtr_points": 108365
     },
     {
       "steam_id": "76561199583579393",
       "name": "Tigerplaysonpc",
-      "elo": 1500.0,
+      "elo": 1494.2,
       "source": "gtr",
-      "gtr_rank": 116,
-      "gtr_points": 106743
+      "gtr_rank": 115,
+      "gtr_points": 106841
     },
     {
       "steam_id": "76561198180909591",
       "name": "[WAM]Odist",
-      "elo": 1497.6,
+      "elo": 1492.9,
       "source": "gtr",
-      "gtr_rank": 118,
-      "gtr_points": 106648
-    },
-    {
-      "steam_id": "76561199028380903",
-      "name": "johnglorp2002",
-      "elo": 1496.4,
-      "source": "gtr",
-      "gtr_rank": 119,
-      "gtr_points": 106643
-    },
-    {
-      "steam_id": "76561198178960505",
-      "name": "SharKy",
-      "elo": 1490.5,
-      "source": "gtr",
-      "gtr_rank": 124,
-      "gtr_points": 105325
+      "gtr_rank": 116,
+      "gtr_points": 106691
     },
     {
       "steam_id": "76561198225327104",
       "name": "Sol",
-      "elo": 1488.2,
+      "elo": 1481.9,
       "source": "gtr",
-      "gtr_rank": 126,
-      "gtr_points": 105231
+      "gtr_rank": 125,
+      "gtr_points": 105062
     },
     {
       "steam_id": "76561198819018242",
       "name": "MaidensVT",
-      "elo": 1483.8,
+      "elo": 1479.5,
       "source": "gtr",
-      "gtr_rank": 130,
-      "gtr_points": 104499
-    },
-    {
-      "steam_id": "76561198049600387",
-      "name": "Straubz",
-      "elo": 1480.5,
-      "source": "gtr",
-      "gtr_rank": 133,
-      "gtr_points": 103329
+      "gtr_rank": 127,
+      "gtr_points": 104470
     },
     {
       "steam_id": "76561198085317266",
       "name": "[EEN] Hang Chang-Pang",
-      "elo": 1479.5,
+      "elo": 1478.4,
       "source": "gtr",
-      "gtr_rank": 134,
-      "gtr_points": 103282
+      "gtr_rank": 128,
+      "gtr_points": 103784
+    },
+    {
+      "steam_id": "76561198049600387",
+      "name": "Straubz",
+      "elo": 1476.1,
+      "source": "gtr",
+      "gtr_rank": 130,
+      "gtr_points": 103323
     },
     {
       "steam_id": "76561198072837360",
       "name": "Orblets",
-      "elo": 1477.4,
+      "elo": 1474.9,
       "source": "gtr",
-      "gtr_rank": 136,
-      "gtr_points": 102908
+      "gtr_rank": 131,
+      "gtr_points": 102998
     },
     {
       "steam_id": "76561199121464627",
       "name": "rsgold",
-      "elo": 1476.3,
+      "elo": 1473.8,
       "source": "gtr",
-      "gtr_rank": 137,
-      "gtr_points": 102878
-    },
-    {
-      "steam_id": "76561198136137440",
-      "name": "rtm_lover2007",
-      "elo": 1474.2,
-      "source": "gtr",
-      "gtr_rank": 139,
-      "gtr_points": 102442
-    },
-    {
-      "steam_id": "76561198857826561",
-      "name": "Junkmas",
-      "elo": 1473.2,
-      "source": "gtr",
-      "gtr_rank": 140,
-      "gtr_points": 102412
-    },
-    {
-      "steam_id": "76561198019079245",
-      "name": "MOW BIG T",
-      "elo": 1471.2,
-      "source": "gtr",
-      "gtr_rank": 142,
-      "gtr_points": 101848
-    },
-    {
-      "steam_id": "76561199032318188",
-      "name": "OccasionallyAmazingGamer",
-      "elo": 1470.2,
-      "source": "gtr",
-      "gtr_rank": 143,
-      "gtr_points": 101773
-    },
-    {
-      "steam_id": "76561198369128224",
-      "name": "rose",
-      "elo": 1469.2,
-      "source": "gtr",
-      "gtr_rank": 144,
-      "gtr_points": 101548
-    },
-    {
-      "steam_id": "76561198285710168",
-      "name": "dencar85",
-      "elo": 1466.3,
-      "source": "gtr",
-      "gtr_rank": 147,
-      "gtr_points": 101313
-    },
-    {
-      "steam_id": "76561198256811489",
-      "name": "Joe Beidl",
-      "elo": 1465.3,
-      "source": "gtr",
-      "gtr_rank": 148,
-      "gtr_points": 100797
-    },
-    {
-      "steam_id": "76561198076209946",
-      "name": "maskeddog",
-      "elo": 1464.3,
-      "source": "gtr",
-      "gtr_rank": 149,
-      "gtr_points": 100782
-    },
-    {
-      "steam_id": "76561198125000151",
-      "name": "Irisdice",
-      "elo": 1463.4,
-      "source": "gtr",
-      "gtr_rank": 150,
-      "gtr_points": 100194
-    },
-    {
-      "steam_id": "76561198147923445",
-      "name": "Aetherhead",
-      "elo": 1462.4,
-      "source": "gtr",
-      "gtr_rank": 151,
-      "gtr_points": 99976
+      "gtr_rank": 132,
+      "gtr_points": 102860
     },
     {
       "steam_id": "76561198325331655",
       "name": "Jorts",
-      "elo": 1461.5,
+      "elo": 1472.7,
       "source": "gtr",
-      "gtr_rank": 152,
-      "gtr_points": 99819
+      "gtr_rank": 133,
+      "gtr_points": 102771
+    },
+    {
+      "steam_id": "76561199032318188",
+      "name": "OccasionallyAmazingGamer",
+      "elo": 1471.6,
+      "source": "gtr",
+      "gtr_rank": 134,
+      "gtr_points": 102734
+    },
+    {
+      "steam_id": "76561198136137440",
+      "name": "rtm_lover2007",
+      "elo": 1469.4,
+      "source": "gtr",
+      "gtr_rank": 136,
+      "gtr_points": 102568
+    },
+    {
+      "steam_id": "76561198857826561",
+      "name": "Junkmas",
+      "elo": 1467.3,
+      "source": "gtr",
+      "gtr_rank": 138,
+      "gtr_points": 102415
+    },
+    {
+      "steam_id": "76561198019079245",
+      "name": "MOW BIG T",
+      "elo": 1465.1,
+      "source": "gtr",
+      "gtr_rank": 140,
+      "gtr_points": 101765
+    },
+    {
+      "steam_id": "76561198369128224",
+      "name": "rose",
+      "elo": 1464.1,
+      "source": "gtr",
+      "gtr_rank": 141,
+      "gtr_points": 101648
+    },
+    {
+      "steam_id": "76561198256811489",
+      "name": "[MIB]Joe Beidl",
+      "elo": 1463.0,
+      "source": "gtr",
+      "gtr_rank": 142,
+      "gtr_points": 101483
+    },
+    {
+      "steam_id": "76561198076209946",
+      "name": "maskeddog",
+      "elo": 1460.0,
+      "source": "gtr",
+      "gtr_rank": 145,
+      "gtr_points": 100726
+    },
+    {
+      "steam_id": "76561198125000151",
+      "name": "Irisdice",
+      "elo": 1458.9,
+      "source": "gtr",
+      "gtr_rank": 146,
+      "gtr_points": 100461
+    },
+    {
+      "steam_id": "76561198147923445",
+      "name": "Aetherhead",
+      "elo": 1457.9,
+      "source": "gtr",
+      "gtr_rank": 147,
+      "gtr_points": 100150
     },
     {
       "steam_id": "76561198040976717",
       "name": "Lilly Fenn",
-      "elo": 1458.7,
+      "elo": 1455.9,
       "source": "gtr",
-      "gtr_rank": 155,
-      "gtr_points": 98389
+      "gtr_rank": 149,
+      "gtr_points": 98791
     },
     {
       "steam_id": "76561198287320070",
       "name": "[KRS] Trash Salad",
-      "elo": 1457.8,
+      "elo": 1455.0,
       "source": "gtr",
-      "gtr_rank": 156,
-      "gtr_points": 98213
+      "gtr_rank": 150,
+      "gtr_points": 98207
     },
     {
       "steam_id": "76561198027616694",
       "name": "tumppu",
-      "elo": 1452.4,
+      "elo": 1450.1,
       "source": "gtr",
-      "gtr_rank": 162,
-      "gtr_points": 96695
+      "gtr_rank": 155,
+      "gtr_points": 96767
     },
     {
       "steam_id": "76561198294066763",
       "name": "DonDirk",
-      "elo": 1451.5,
+      "elo": 1449.2,
       "source": "gtr",
-      "gtr_rank": 163,
-      "gtr_points": 96151
+      "gtr_rank": 156,
+      "gtr_points": 96103
     },
     {
       "steam_id": "76561199385621747",
       "name": "DinoDeano",
-      "elo": 1448.1,
+      "elo": 1444.5,
       "source": "gtr",
-      "gtr_rank": 167,
-      "gtr_points": 95310
+      "gtr_rank": 161,
+      "gtr_points": 95392
     },
     {
       "steam_id": "76561198210248213",
       "name": "CodeingerCat",
-      "elo": 1446.4,
+      "elo": 1440.0,
       "source": "gtr",
-      "gtr_rank": 169,
-      "gtr_points": 95303
-    },
-    {
-      "steam_id": "76561199095914675",
-      "name": "Icey",
-      "elo": 1439.8,
-      "source": "gtr",
-      "gtr_rank": 177,
-      "gtr_points": 94604
+      "gtr_rank": 166,
+      "gtr_points": 95212
     },
     {
       "steam_id": "76561198000950884",
       "name": "Dhalucard",
-      "elo": 1438.2,
+      "elo": 1437.4,
       "source": "gtr",
-      "gtr_rank": 179,
-      "gtr_points": 94432
+      "gtr_rank": 169,
+      "gtr_points": 94788
     },
     {
       "steam_id": "76561198129913292",
       "name": "Sahne mit Bohnen",
-      "elo": 1436.6,
+      "elo": 1431.4,
       "source": "gtr",
-      "gtr_rank": 181,
-      "gtr_points": 93957
-    },
-    {
-      "steam_id": "76561198450617537",
-      "name": "Agent_Lynx",
-      "elo": 1432.7,
-      "source": "gtr",
-      "gtr_rank": 186,
-      "gtr_points": 92823
+      "gtr_rank": 176,
+      "gtr_points": 93815
     },
     {
       "steam_id": "76561199672891268",
       "name": "lingamer",
-      "elo": 1431.9,
+      "elo": 1429.7,
       "source": "gtr",
-      "gtr_rank": 187,
-      "gtr_points": 92589
+      "gtr_rank": 178,
+      "gtr_points": 93587
+    },
+    {
+      "steam_id": "76561198450617537",
+      "name": "Agent_Lynx",
+      "elo": 1428.1,
+      "source": "gtr",
+      "gtr_rank": 180,
+      "gtr_points": 92810
     },
     {
       "steam_id": "76561198020771362",
       "name": "Dracos Vaddern",
-      "elo": 1431.2,
+      "elo": 1426.4,
       "source": "gtr",
-      "gtr_rank": 188,
-      "gtr_points": 92347
+      "gtr_rank": 182,
+      "gtr_points": 92398
     },
     {
       "steam_id": "76561197986463414",
       "name": "Xertz",
-      "elo": 1429.7,
+      "elo": 1425.6,
       "source": "gtr",
-      "gtr_rank": 190,
-      "gtr_points": 92090
+      "gtr_rank": 183,
+      "gtr_points": 92261
     },
     {
       "steam_id": "76561198414815154",
       "name": "Ooohbilly",
-      "elo": 1428.9,
+      "elo": 1424.8,
       "source": "gtr",
-      "gtr_rank": 191,
-      "gtr_points": 91775
+      "gtr_rank": 184,
+      "gtr_points": 91966
     },
     {
       "steam_id": "76561199840967484",
       "name": "[ZPKT]Aurum",
-      "elo": 1428.2,
+      "elo": 1423.2,
       "source": "gtr",
-      "gtr_rank": 192,
-      "gtr_points": 91711
+      "gtr_rank": 186,
+      "gtr_points": 91658
     },
     {
       "steam_id": "76561198042535008",
       "name": "󠀡󠀡 ⁧⁧:3pacalypse :TheD",
-      "elo": 1427.4,
+      "elo": 1422.4,
       "source": "gtr",
-      "gtr_rank": 193,
-      "gtr_points": 91520
+      "gtr_rank": 187,
+      "gtr_points": 91494
     },
     {
       "steam_id": "76561199037764026",
       "name": "laurin",
-      "elo": 1425.2,
+      "elo": 1420.9,
       "source": "gtr",
-      "gtr_rank": 196,
-      "gtr_points": 91324
-    },
-    {
-      "steam_id": "76561198033713278",
-      "name": "crimson",
-      "elo": 1423.1,
-      "source": "gtr",
-      "gtr_rank": 199,
-      "gtr_points": 91088
+      "gtr_rank": 189,
+      "gtr_points": 91195
     },
     {
       "steam_id": "76561198855034411",
       "name": "DOA | Grimmlon",
-      "elo": 1422.3,
+      "elo": 1420.1,
       "source": "gtr",
-      "gtr_rank": 200,
-      "gtr_points": 90878
+      "gtr_rank": 190,
+      "gtr_points": 91047
     },
     {
-      "steam_id": "76561199043210759",
-      "name": "Nicolas_Gamer5476",
-      "elo": 1420.2,
+      "steam_id": "76561198033713278",
+      "name": "crimson",
+      "elo": 1419.3,
       "source": "gtr",
-      "gtr_rank": 203,
-      "gtr_points": 90492
-    },
-    {
-      "steam_id": "76561198408866688",
-      "name": "Toothygaming",
-      "elo": 1418.8,
-      "source": "gtr",
-      "gtr_rank": 205,
-      "gtr_points": 89995
-    },
-    {
-      "steam_id": "76561198348911001",
-      "name": "Kreeeeee",
-      "elo": 1417.4,
-      "source": "gtr",
-      "gtr_rank": 207,
-      "gtr_points": 89618
-    },
-    {
-      "steam_id": "76561198031026580",
-      "name": "WotterBytes",
-      "elo": 1416.8,
-      "source": "gtr",
-      "gtr_rank": 208,
-      "gtr_points": 89043
-    },
-    {
-      "steam_id": "76561198109773525",
-      "name": "Valco",
-      "elo": 1414.7,
-      "source": "gtr",
-      "gtr_rank": 211,
-      "gtr_points": 88777
-    },
-    {
-      "steam_id": "76561198044311728",
-      "name": "ezzie",
-      "elo": 1414.0,
-      "source": "gtr",
-      "gtr_rank": 212,
-      "gtr_points": 88351
-    },
-    {
-      "steam_id": "76561199580052002",
-      "name": "TheRockingSheep",
-      "elo": 1411.4,
-      "source": "gtr",
-      "gtr_rank": 216,
-      "gtr_points": 87602
-    },
-    {
-      "steam_id": "76561198447684490",
-      "name": "Rige-e",
-      "elo": 1410.7,
-      "source": "gtr",
-      "gtr_rank": 217,
-      "gtr_points": 87590
-    },
-    {
-      "steam_id": "76561199101994275",
-      "name": "VroomVroomer",
-      "elo": 1409.4,
-      "source": "gtr",
-      "gtr_rank": 219,
-      "gtr_points": 87271
-    },
-    {
-      "steam_id": "76561198013828574",
-      "name": "ioi8",
-      "elo": 1408.8,
-      "source": "gtr",
-      "gtr_rank": 220,
-      "gtr_points": 87138
-    },
-    {
-      "steam_id": "76561198272722888",
-      "name": "huhconduct",
-      "elo": 1408.1,
-      "source": "gtr",
-      "gtr_rank": 221,
-      "gtr_points": 87137
-    },
-    {
-      "steam_id": "76561198656599587",
-      "name": "sleezy",
-      "elo": 1407.5,
-      "source": "gtr",
-      "gtr_rank": 222,
-      "gtr_points": 86884
-    },
-    {
-      "steam_id": "76561198408784685",
-      "name": "Cornholio",
-      "elo": 1406.8,
-      "source": "gtr",
-      "gtr_rank": 223,
-      "gtr_points": 86437
-    },
-    {
-      "steam_id": "76561198870312435",
-      "name": "[VK] Redeemed Ulv_RaVn",
-      "elo": 1405.6,
-      "source": "gtr",
-      "gtr_rank": 225,
-      "gtr_points": 86208
-    },
-    {
-      "steam_id": "76561197971853578",
-      "name": "R3P",
-      "elo": 1404.9,
-      "source": "gtr",
-      "gtr_rank": 226,
-      "gtr_points": 86041
-    },
-    {
-      "steam_id": "76561198107216213",
-      "name": "13Silvers",
-      "elo": 1404.3,
-      "source": "gtr",
-      "gtr_rank": 227,
-      "gtr_points": 85787
-    },
-    {
-      "steam_id": "76561198894844131",
-      "name": "d r a t i n i",
-      "elo": 1403.7,
-      "source": "gtr",
-      "gtr_rank": 228,
-      "gtr_points": 85598
-    },
-    {
-      "steam_id": "76561198964959447",
-      "name": "lokja",
-      "elo": 1403.0,
-      "source": "gtr",
-      "gtr_rank": 229,
-      "gtr_points": 85217
-    },
-    {
-      "steam_id": "76561198984933444",
-      "name": "VoidLeech",
-      "elo": 1402.4,
-      "source": "gtr",
-      "gtr_rank": 230,
-      "gtr_points": 85169
-    },
-    {
-      "steam_id": "76561199153054076",
-      "name": "Milk Man",
-      "elo": 1401.8,
-      "source": "gtr",
-      "gtr_rank": 231,
-      "gtr_points": 85131
-    },
-    {
-      "steam_id": "76561197997866088",
-      "name": "Pilaf",
-      "elo": 1401.2,
-      "source": "gtr",
-      "gtr_rank": 232,
-      "gtr_points": 85122
-    },
-    {
-      "steam_id": "76561198134781036",
-      "name": "dudeeitsraymond",
-      "elo": 1400.6,
-      "source": "gtr",
-      "gtr_rank": 233,
-      "gtr_points": 84660
-    },
-    {
-      "steam_id": "76561197974645050",
-      "name": "SolaFide",
-      "elo": 1400.0,
-      "source": "gtr",
-      "gtr_rank": 234,
-      "gtr_points": 84219
-    },
-    {
-      "steam_id": "76561199018156733",
-      "name": "NeonW1zard",
-      "elo": 1399.4,
-      "source": "gtr",
-      "gtr_rank": 235,
-      "gtr_points": 83819
-    },
-    {
-      "steam_id": "76561197960619506",
-      "name": "Zvenne",
-      "elo": 1398.7,
-      "source": "gtr",
-      "gtr_rank": 236,
-      "gtr_points": 83553
-    },
-    {
-      "steam_id": "76561198161591192",
-      "name": "''",
-      "elo": 1398.1,
-      "source": "gtr",
-      "gtr_rank": 237,
-      "gtr_points": 83498
-    },
-    {
-      "steam_id": "76561198186244743",
-      "name": "even_and_even",
-      "elo": 1396.3,
-      "source": "gtr",
-      "gtr_rank": 240,
-      "gtr_points": 82352
-    },
-    {
-      "steam_id": "76561198871050719",
-      "name": "Kniremijer",
-      "elo": 1395.8,
-      "source": "gtr",
-      "gtr_rank": 241,
-      "gtr_points": 81543
-    },
-    {
-      "steam_id": "76561199093841299",
-      "name": "Shinikage221",
-      "elo": 1393.4,
-      "source": "gtr",
-      "gtr_rank": 245,
-      "gtr_points": 81089
-    },
-    {
-      "steam_id": "76561199064553170",
-      "name": "Llama",
-      "elo": 1392.2,
-      "source": "gtr",
-      "gtr_rank": 247,
-      "gtr_points": 80509
-    },
-    {
-      "steam_id": "76561199123096930",
-      "name": "soap",
-      "elo": 1391.7,
-      "source": "gtr",
-      "gtr_rank": 248,
-      "gtr_points": 80504
-    },
-    {
-      "steam_id": "76561199002621651",
-      "name": "Lunarbunny",
-      "elo": 1391.1,
-      "source": "gtr",
-      "gtr_rank": 249,
-      "gtr_points": 79990
-    },
-    {
-      "steam_id": "76561198158497194",
-      "name": "mori_cinis",
-      "elo": 1390.5,
-      "source": "gtr",
-      "gtr_rank": 250,
-      "gtr_points": 79933
-    },
-    {
-      "steam_id": "76561199521440061",
-      "name": "An actual Bear",
-      "elo": 1390.0,
-      "source": "gtr",
-      "gtr_rank": 251,
-      "gtr_points": 79385
-    },
-    {
-      "steam_id": "76561198039621545",
-      "name": "edge1123",
-      "elo": 1389.4,
-      "source": "gtr",
-      "gtr_rank": 252,
-      "gtr_points": 79351
-    },
-    {
-      "steam_id": "76561197997447955",
-      "name": "lordarnoud",
-      "elo": 1388.8,
-      "source": "gtr",
-      "gtr_rank": 253,
-      "gtr_points": 79287
-    },
-    {
-      "steam_id": "76561198018907930",
-      "name": "Prattable",
-      "elo": 1388.3,
-      "source": "gtr",
-      "gtr_rank": 254,
-      "gtr_points": 79034
-    },
-    {
-      "steam_id": "76561198121234834",
-      "name": "Wiwiknight",
-      "elo": 1387.1,
-      "source": "gtr",
-      "gtr_rank": 256,
-      "gtr_points": 78139
-    },
-    {
-      "steam_id": "76561198051435874",
-      "name": "H3draut3r",
-      "elo": 1386.6,
-      "source": "gtr",
-      "gtr_rank": 257,
-      "gtr_points": 78077
-    },
-    {
-      "steam_id": "76561199046913177",
-      "name": "Leech",
-      "elo": 1386.0,
-      "source": "gtr",
-      "gtr_rank": 258,
-      "gtr_points": 78049
-    },
-    {
-      "steam_id": "76561198174686486",
-      "name": "MacroMelon",
-      "elo": 1385.5,
-      "source": "gtr",
-      "gtr_rank": 259,
-      "gtr_points": 77858
-    },
-    {
-      "steam_id": "76561198090052084",
-      "name": "Lewd",
-      "elo": 1384.9,
-      "source": "gtr",
-      "gtr_rank": 260,
-      "gtr_points": 77562
-    },
-    {
-      "steam_id": "76561198087920415",
-      "name": "aardvarkjon",
-      "elo": 1383.8,
-      "source": "gtr",
-      "gtr_rank": 262,
-      "gtr_points": 77252
-    },
-    {
-      "steam_id": "76561198056011070",
-      "name": "lavnos",
-      "elo": 1383.3,
-      "source": "gtr",
-      "gtr_rank": 263,
-      "gtr_points": 77182
-    },
-    {
-      "steam_id": "76561199402432855",
-      "name": "Panda",
-      "elo": 1382.8,
-      "source": "gtr",
-      "gtr_rank": 264,
-      "gtr_points": 76863
-    },
-    {
-      "steam_id": "76561198118195123",
-      "name": "GandalfSyrup",
-      "elo": 1382.2,
-      "source": "gtr",
-      "gtr_rank": 265,
-      "gtr_points": 76802
+      "gtr_rank": 191,
+      "gtr_points": 90934
     },
     {
       "steam_id": "76561199194961353",
       "name": "Hunter",
-      "elo": 1381.7,
+      "elo": 1418.5,
       "source": "gtr",
-      "gtr_rank": 266,
-      "gtr_points": 76762
+      "gtr_rank": 192,
+      "gtr_points": 90723
+    },
+    {
+      "steam_id": "76561199043210759",
+      "name": "Nicolas_Gamer5476",
+      "elo": 1417.0,
+      "source": "gtr",
+      "gtr_rank": 194,
+      "gtr_points": 90535
+    },
+    {
+      "steam_id": "76561198408866688",
+      "name": "Toothygaming",
+      "elo": 1414.7,
+      "source": "gtr",
+      "gtr_rank": 197,
+      "gtr_points": 89949
+    },
+    {
+      "steam_id": "76561198348911001",
+      "name": "[MMM]Kreeeeee",
+      "elo": 1414.0,
+      "source": "gtr",
+      "gtr_rank": 198,
+      "gtr_points": 89740
+    },
+    {
+      "steam_id": "76561198031026580",
+      "name": "WotterBytes",
+      "elo": 1413.2,
+      "source": "gtr",
+      "gtr_rank": 199,
+      "gtr_points": 89166
+    },
+    {
+      "steam_id": "76561198109773525",
+      "name": "Valco",
+      "elo": 1411.0,
+      "source": "gtr",
+      "gtr_rank": 202,
+      "gtr_points": 88778
+    },
+    {
+      "steam_id": "76561198044311728",
+      "name": "ezzie",
+      "elo": 1409.6,
+      "source": "gtr",
+      "gtr_rank": 204,
+      "gtr_points": 88267
+    },
+    {
+      "steam_id": "76561198656599587",
+      "name": "sleezy",
+      "elo": 1407.4,
+      "source": "gtr",
+      "gtr_rank": 207,
+      "gtr_points": 87765
+    },
+    {
+      "steam_id": "76561199580052002",
+      "name": "TheRockingSheep",
+      "elo": 1406.7,
+      "source": "gtr",
+      "gtr_rank": 208,
+      "gtr_points": 87614
+    },
+    {
+      "steam_id": "76561198447684490",
+      "name": "Rige-e",
+      "elo": 1405.3,
+      "source": "gtr",
+      "gtr_rank": 210,
+      "gtr_points": 87439
+    },
+    {
+      "steam_id": "76561198272722888",
+      "name": "huhconduct",
+      "elo": 1404.6,
+      "source": "gtr",
+      "gtr_rank": 211,
+      "gtr_points": 87341
+    },
+    {
+      "steam_id": "76561199101994275",
+      "name": "VroomVroomer",
+      "elo": 1403.9,
+      "source": "gtr",
+      "gtr_rank": 212,
+      "gtr_points": 87273
+    },
+    {
+      "steam_id": "76561198013828574",
+      "name": "ioi8",
+      "elo": 1403.2,
+      "source": "gtr",
+      "gtr_rank": 213,
+      "gtr_points": 87231
+    },
+    {
+      "steam_id": "76561198964959447",
+      "name": "lokja",
+      "elo": 1402.5,
+      "source": "gtr",
+      "gtr_rank": 214,
+      "gtr_points": 86823
+    },
+    {
+      "steam_id": "76561198408784685",
+      "name": "Cornholio",
+      "elo": 1401.8,
+      "source": "gtr",
+      "gtr_rank": 215,
+      "gtr_points": 86442
+    },
+    {
+      "steam_id": "76561198107216213",
+      "name": "13Silvers",
+      "elo": 1400.5,
+      "source": "gtr",
+      "gtr_rank": 217,
+      "gtr_points": 86332
+    },
+    {
+      "steam_id": "76561198870312435",
+      "name": "[VK] Redeemed Ulv_RaVn",
+      "elo": 1399.8,
+      "source": "gtr",
+      "gtr_rank": 218,
+      "gtr_points": 86069
+    },
+    {
+      "steam_id": "76561197971853578",
+      "name": "R3P",
+      "elo": 1399.1,
+      "source": "gtr",
+      "gtr_rank": 219,
+      "gtr_points": 85833
+    },
+    {
+      "steam_id": "76561198894844131",
+      "name": "d r a t i n i",
+      "elo": 1398.4,
+      "source": "gtr",
+      "gtr_rank": 220,
+      "gtr_points": 85546
+    },
+    {
+      "steam_id": "76561199153054076",
+      "name": "Milk Man",
+      "elo": 1397.8,
+      "source": "gtr",
+      "gtr_rank": 221,
+      "gtr_points": 85253
+    },
+    {
+      "steam_id": "76561197997866088",
+      "name": "Pilaf",
+      "elo": 1397.1,
+      "source": "gtr",
+      "gtr_rank": 222,
+      "gtr_points": 85112
+    },
+    {
+      "steam_id": "76561198134781036",
+      "name": "dudeeitsraymond",
+      "elo": 1396.4,
+      "source": "gtr",
+      "gtr_rank": 223,
+      "gtr_points": 84576
+    },
+    {
+      "steam_id": "76561197974645050",
+      "name": "SolaFide",
+      "elo": 1395.8,
+      "source": "gtr",
+      "gtr_rank": 224,
+      "gtr_points": 84494
+    },
+    {
+      "steam_id": "76561199018156733",
+      "name": "NeonW1zard",
+      "elo": 1395.1,
+      "source": "gtr",
+      "gtr_rank": 225,
+      "gtr_points": 84066
+    },
+    {
+      "steam_id": "76561197960619506",
+      "name": "Zvenne",
+      "elo": 1394.5,
+      "source": "gtr",
+      "gtr_rank": 226,
+      "gtr_points": 83560
+    },
+    {
+      "steam_id": "76561198161591192",
+      "name": "''",
+      "elo": 1393.2,
+      "source": "gtr",
+      "gtr_rank": 228,
+      "gtr_points": 83418
+    },
+    {
+      "steam_id": "76561198186244743",
+      "name": "even_and_even",
+      "elo": 1391.2,
+      "source": "gtr",
+      "gtr_rank": 231,
+      "gtr_points": 82441
+    },
+    {
+      "steam_id": "76561199093841299",
+      "name": "Shinikage221",
+      "elo": 1390.0,
+      "source": "gtr",
+      "gtr_rank": 233,
+      "gtr_points": 81648
+    },
+    {
+      "steam_id": "76561198871050719",
+      "name": "Kniremijer",
+      "elo": 1389.3,
+      "source": "gtr",
+      "gtr_rank": 234,
+      "gtr_points": 81537
+    },
+    {
+      "steam_id": "76561199064553170",
+      "name": "Llama",
+      "elo": 1387.5,
+      "source": "gtr",
+      "gtr_rank": 237,
+      "gtr_points": 80750
+    },
+    {
+      "steam_id": "76561199123096930",
+      "name": "soap",
+      "elo": 1386.8,
+      "source": "gtr",
+      "gtr_rank": 238,
+      "gtr_points": 80455
+    },
+    {
+      "steam_id": "76561199002621651",
+      "name": "Lunarbunny",
+      "elo": 1386.2,
+      "source": "gtr",
+      "gtr_rank": 239,
+      "gtr_points": 80347
+    },
+    {
+      "steam_id": "76561198158497194",
+      "name": "mori_cinis",
+      "elo": 1385.6,
+      "source": "gtr",
+      "gtr_rank": 240,
+      "gtr_points": 79954
+    },
+    {
+      "steam_id": "76561198039621545",
+      "name": "edge1123",
+      "elo": 1385.0,
+      "source": "gtr",
+      "gtr_rank": 241,
+      "gtr_points": 79317
+    },
+    {
+      "steam_id": "76561197997447955",
+      "name": "lordarnoud",
+      "elo": 1384.4,
+      "source": "gtr",
+      "gtr_rank": 242,
+      "gtr_points": 79281
+    },
+    {
+      "steam_id": "76561199521440061",
+      "name": "An actual Bear",
+      "elo": 1383.8,
+      "source": "gtr",
+      "gtr_rank": 243,
+      "gtr_points": 79260
+    },
+    {
+      "steam_id": "76561198018907930",
+      "name": "Prattable",
+      "elo": 1383.2,
+      "source": "gtr",
+      "gtr_rank": 244,
+      "gtr_points": 79062
+    },
+    {
+      "steam_id": "76561198121234834",
+      "name": "Wiwiknight",
+      "elo": 1382.0,
+      "source": "gtr",
+      "gtr_rank": 246,
+      "gtr_points": 78057
+    },
+    {
+      "steam_id": "76561199046913177",
+      "name": "Leech",
+      "elo": 1381.4,
+      "source": "gtr",
+      "gtr_rank": 247,
+      "gtr_points": 78023
+    },
+    {
+      "steam_id": "76561198051435874",
+      "name": "H3draut3r",
+      "elo": 1380.8,
+      "source": "gtr",
+      "gtr_rank": 248,
+      "gtr_points": 78012
+    },
+    {
+      "steam_id": "76561198174686486",
+      "name": "MacroMelon",
+      "elo": 1380.2,
+      "source": "gtr",
+      "gtr_rank": 249,
+      "gtr_points": 77811
+    },
+    {
+      "steam_id": "76561198090052084",
+      "name": "Lewd",
+      "elo": 1379.0,
+      "source": "gtr",
+      "gtr_rank": 251,
+      "gtr_points": 77628
+    },
+    {
+      "steam_id": "76561198087920415",
+      "name": "[JON]aardvarkjon",
+      "elo": 1378.4,
+      "source": "gtr",
+      "gtr_rank": 252,
+      "gtr_points": 77308
+    },
+    {
+      "steam_id": "76561199402432855",
+      "name": "Panda",
+      "elo": 1377.8,
+      "source": "gtr",
+      "gtr_rank": 253,
+      "gtr_points": 76817
     },
     {
       "steam_id": "76561198338812990",
       "name": "Half-Qilin",
-      "elo": 1381.1,
+      "elo": 1377.2,
       "source": "gtr",
-      "gtr_rank": 267,
-      "gtr_points": 76718
+      "gtr_rank": 254,
+      "gtr_points": 76681
     },
     {
       "steam_id": "76561199051943706",
       "name": "kingmonkey555",
-      "elo": 1380.6,
+      "elo": 1376.6,
       "source": "gtr",
-      "gtr_rank": 268,
-      "gtr_points": 76343
-    },
-    {
-      "steam_id": "76561198030296976",
-      "name": "[FAE]Kyn",
-      "elo": 1380.1,
-      "source": "gtr",
-      "gtr_rank": 269,
-      "gtr_points": 76086
-    },
-    {
-      "steam_id": "76561198028157937",
-      "name": "Kid Sobek",
-      "elo": 1379.6,
-      "source": "gtr",
-      "gtr_rank": 270,
-      "gtr_points": 76006
-    },
-    {
-      "steam_id": "76561198083545292",
-      "name": "Bean",
-      "elo": 1379.0,
-      "source": "gtr",
-      "gtr_rank": 271,
-      "gtr_points": 75975
-    },
-    {
-      "steam_id": "76561198079035062",
-      "name": "Ethan",
-      "elo": 1378.5,
-      "source": "gtr",
-      "gtr_rank": 272,
-      "gtr_points": 75917
-    },
-    {
-      "steam_id": "76561197999607109",
-      "name": "jjwoznia",
-      "elo": 1378.0,
-      "source": "gtr",
-      "gtr_rank": 273,
-      "gtr_points": 75493
-    },
-    {
-      "steam_id": "76561198211007028",
-      "name": "Bjenk4",
-      "elo": 1377.5,
-      "source": "gtr",
-      "gtr_rank": 274,
-      "gtr_points": 75227
-    },
-    {
-      "steam_id": "76561198162390631",
-      "name": "DryDoc",
-      "elo": 1374.9,
-      "source": "gtr",
-      "gtr_rank": 279,
-      "gtr_points": 74340
-    },
-    {
-      "steam_id": "76561199481595548",
-      "name": "DgGamez",
-      "elo": 1374.4,
-      "source": "gtr",
-      "gtr_rank": 280,
-      "gtr_points": 74214
-    },
-    {
-      "steam_id": "76561199099487849",
-      "name": "Mountacats",
-      "elo": 1373.9,
-      "source": "gtr",
-      "gtr_rank": 281,
-      "gtr_points": 74165
-    },
-    {
-      "steam_id": "76561197970453665",
-      "name": "Viice",
-      "elo": 1372.8,
-      "source": "gtr",
-      "gtr_rank": 283,
-      "gtr_points": 74097
-    },
-    {
-      "steam_id": "76561197961839997",
-      "name": "Braininator",
-      "elo": 1372.3,
-      "source": "gtr",
-      "gtr_rank": 284,
-      "gtr_points": 74074
-    },
-    {
-      "steam_id": "76561198385703512",
-      "name": "Last",
-      "elo": 1371.8,
-      "source": "gtr",
-      "gtr_rank": 285,
-      "gtr_points": 74015
-    },
-    {
-      "steam_id": "76561199445295521",
-      "name": "tws20so",
-      "elo": 1370.8,
-      "source": "gtr",
-      "gtr_rank": 287,
-      "gtr_points": 73531
-    },
-    {
-      "steam_id": "76561198441746897",
-      "name": "CaptainD54321 (they/she)",
-      "elo": 1370.3,
-      "source": "gtr",
-      "gtr_rank": 288,
-      "gtr_points": 73481
-    },
-    {
-      "steam_id": "76561198179915622",
-      "name": "Ultimate Billy",
-      "elo": 1369.9,
-      "source": "gtr",
-      "gtr_rank": 289,
-      "gtr_points": 73396
-    },
-    {
-      "steam_id": "76561198151320543",
-      "name": "Gerald",
-      "elo": 1369.4,
-      "source": "gtr",
-      "gtr_rank": 290,
-      "gtr_points": 73182
-    },
-    {
-      "steam_id": "76561199869518481",
-      "name": "jdeshone",
-      "elo": 1368.9,
-      "source": "gtr",
-      "gtr_rank": 291,
-      "gtr_points": 73160
-    },
-    {
-      "steam_id": "76561198079414512",
-      "name": "buh",
-      "elo": 1368.4,
-      "source": "gtr",
-      "gtr_rank": 292,
-      "gtr_points": 72856
+      "gtr_rank": 255,
+      "gtr_points": 76470
     },
     {
       "steam_id": "76561198195303514",
       "name": "Mr. X",
-      "elo": 1367.4,
+      "elo": 1376.1,
       "source": "gtr",
-      "gtr_rank": 294,
-      "gtr_points": 72807
+      "gtr_rank": 256,
+      "gtr_points": 76164
     },
     {
-      "steam_id": "76561198147823227",
-      "name": "R_T",
-      "elo": 1366.9,
+      "steam_id": "76561198028157937",
+      "name": "Kid Sobek",
+      "elo": 1375.5,
       "source": "gtr",
-      "gtr_rank": 295,
-      "gtr_points": 72615
+      "gtr_rank": 257,
+      "gtr_points": 76145
+    },
+    {
+      "steam_id": "76561198083545292",
+      "name": "Bean",
+      "elo": 1374.9,
+      "source": "gtr",
+      "gtr_rank": 258,
+      "gtr_points": 75992
+    },
+    {
+      "steam_id": "76561198079035062",
+      "name": "Ethan",
+      "elo": 1374.4,
+      "source": "gtr",
+      "gtr_rank": 259,
+      "gtr_points": 75898
+    },
+    {
+      "steam_id": "76561197999607109",
+      "name": "jjwoznia",
+      "elo": 1373.8,
+      "source": "gtr",
+      "gtr_rank": 260,
+      "gtr_points": 75642
+    },
+    {
+      "steam_id": "76561198211007028",
+      "name": "Bjenk4",
+      "elo": 1373.2,
+      "source": "gtr",
+      "gtr_rank": 261,
+      "gtr_points": 75637
+    },
+    {
+      "steam_id": "76561198056011070",
+      "name": "lavnos",
+      "elo": 1372.7,
+      "source": "gtr",
+      "gtr_rank": 262,
+      "gtr_points": 75602
+    },
+    {
+      "steam_id": "76561199481595548",
+      "name": "DgGamez",
+      "elo": 1372.1,
+      "source": "gtr",
+      "gtr_rank": 263,
+      "gtr_points": 75043
+    },
+    {
+      "steam_id": "76561199099487849",
+      "name": "Mountacats",
+      "elo": 1368.8,
+      "source": "gtr",
+      "gtr_rank": 269,
+      "gtr_points": 74298
+    },
+    {
+      "steam_id": "76561197970453665",
+      "name": "Viice",
+      "elo": 1367.7,
+      "source": "gtr",
+      "gtr_rank": 271,
+      "gtr_points": 74220
+    },
+    {
+      "steam_id": "76561198162390631",
+      "name": "DryDoc",
+      "elo": 1367.1,
+      "source": "gtr",
+      "gtr_rank": 272,
+      "gtr_points": 73994
+    },
+    {
+      "steam_id": "76561197961839997",
+      "name": "Braininator",
+      "elo": 1366.6,
+      "source": "gtr",
+      "gtr_rank": 273,
+      "gtr_points": 73940
+    },
+    {
+      "steam_id": "76561198385703512",
+      "name": "Last",
+      "elo": 1366.0,
+      "source": "gtr",
+      "gtr_rank": 274,
+      "gtr_points": 73824
+    },
+    {
+      "steam_id": "76561198179915622",
+      "name": "Ultimate Billy",
+      "elo": 1365.5,
+      "source": "gtr",
+      "gtr_rank": 275,
+      "gtr_points": 73732
+    },
+    {
+      "steam_id": "76561199869518481",
+      "name": "jdeshone",
+      "elo": 1365.0,
+      "source": "gtr",
+      "gtr_rank": 276,
+      "gtr_points": 73634
+    },
+    {
+      "steam_id": "76561199445295521",
+      "name": "tws20so",
+      "elo": 1363.9,
+      "source": "gtr",
+      "gtr_rank": 278,
+      "gtr_points": 73585
+    },
+    {
+      "steam_id": "76561198441746897",
+      "name": "CaptainD54321 (she/it)",
+      "elo": 1363.4,
+      "source": "gtr",
+      "gtr_rank": 279,
+      "gtr_points": 73405
+    },
+    {
+      "steam_id": "76561198151320543",
+      "name": "Gerald",
+      "elo": 1362.8,
+      "source": "gtr",
+      "gtr_rank": 280,
+      "gtr_points": 72907
+    },
+    {
+      "steam_id": "76561198079414512",
+      "name": "buh",
+      "elo": 1362.3,
+      "source": "gtr",
+      "gtr_rank": 281,
+      "gtr_points": 72878
     },
     {
       "steam_id": "76561199162337102",
       "name": "ZTR177",
-      "elo": 1366.4,
+      "elo": 1360.8,
       "source": "gtr",
-      "gtr_rank": 296,
-      "gtr_points": 72190
+      "gtr_rank": 284,
+      "gtr_points": 72206
     },
     {
       "steam_id": "76561199085064822",
       "name": "pinkpigsociety",
-      "elo": 1365.5,
+      "elo": 1360.2,
       "source": "gtr",
-      "gtr_rank": 298,
-      "gtr_points": 71929
+      "gtr_rank": 285,
+      "gtr_points": 71999
     },
     {
       "steam_id": "76561199221520553",
       "name": "EMel_",
-      "elo": 1365.0,
+      "elo": 1359.7,
       "source": "gtr",
-      "gtr_rank": 299,
-      "gtr_points": 71736
+      "gtr_rank": 286,
+      "gtr_points": 71825
     },
     {
       "steam_id": "76561198084622273",
       "name": "Vampiro21",
-      "elo": 1364.5,
+      "elo": 1359.2,
       "source": "gtr",
-      "gtr_rank": 300,
-      "gtr_points": 71601
-    },
-    {
-      "steam_id": "76561198120917242",
-      "name": "DiamonDoughnut",
-      "elo": 1363.6,
-      "source": "gtr",
-      "gtr_rank": 302,
-      "gtr_points": 71152
-    },
-    {
-      "steam_id": "76561199229647570",
-      "name": "jabob2112",
-      "elo": 1363.1,
-      "source": "gtr",
-      "gtr_rank": 303,
-      "gtr_points": 71024
-    },
-    {
-      "steam_id": "76561199229275180",
-      "name": "Zakusa",
-      "elo": 1362.2,
-      "source": "gtr",
-      "gtr_rank": 305,
-      "gtr_points": 70874
-    },
-    {
-      "steam_id": "76561198807977257",
-      "name": "hostile",
-      "elo": 1361.7,
-      "source": "gtr",
-      "gtr_rank": 306,
-      "gtr_points": 70479
-    },
-    {
-      "steam_id": "76561198263625413",
-      "name": "kardnic",
-      "elo": 1360.8,
-      "source": "gtr",
-      "gtr_rank": 308,
-      "gtr_points": 70152
-    },
-    {
-      "steam_id": "76561198317091382",
-      "name": "Tj1611",
-      "elo": 1360.3,
-      "source": "gtr",
-      "gtr_rank": 309,
-      "gtr_points": 70065
-    },
-    {
-      "steam_id": "76561198190766586",
-      "name": "Cubic_daredevil",
-      "elo": 1359.8,
-      "source": "gtr",
-      "gtr_rank": 310,
-      "gtr_points": 70034
-    },
-    {
-      "steam_id": "76561198007633898",
-      "name": "Der-KÖ",
-      "elo": 1359.4,
-      "source": "gtr",
-      "gtr_rank": 311,
-      "gtr_points": 69768
-    },
-    {
-      "steam_id": "76561198171222118",
-      "name": "b17bobby",
-      "elo": 1358.5,
-      "source": "gtr",
-      "gtr_rank": 313,
-      "gtr_points": 69331
-    },
-    {
-      "steam_id": "76561197975007714",
-      "name": "ArrrT",
-      "elo": 1358.0,
-      "source": "gtr",
-      "gtr_rank": 314,
-      "gtr_points": 69266
-    },
-    {
-      "steam_id": "76561199014646093",
-      "name": "[TTV] Anxietea Fox",
-      "elo": 1357.6,
-      "source": "gtr",
-      "gtr_rank": 315,
-      "gtr_points": 68645
-    },
-    {
-      "steam_id": "76561198135377787",
-      "name": "Felislazuli",
-      "elo": 1357.1,
-      "source": "gtr",
-      "gtr_rank": 316,
-      "gtr_points": 68635
-    },
-    {
-      "steam_id": "76561198317089945",
-      "name": "ThePetersson",
-      "elo": 1356.7,
-      "source": "gtr",
-      "gtr_rank": 317,
-      "gtr_points": 68457
-    },
-    {
-      "steam_id": "76561198420124760",
-      "name": "liz1rd",
-      "elo": 1356.2,
-      "source": "gtr",
-      "gtr_rank": 318,
-      "gtr_points": 68442
-    },
-    {
-      "steam_id": "76561198436518745",
-      "name": "Gruselda1",
-      "elo": 1355.8,
-      "source": "gtr",
-      "gtr_rank": 319,
-      "gtr_points": 68365
-    },
-    {
-      "steam_id": "76561198130056087",
-      "name": "Amystika",
-      "elo": 1355.3,
-      "source": "gtr",
-      "gtr_rank": 320,
-      "gtr_points": 68285
-    },
-    {
-      "steam_id": "76561199014850973",
-      "name": "MinMag",
-      "elo": 1354.9,
-      "source": "gtr",
-      "gtr_rank": 321,
-      "gtr_points": 68282
-    },
-    {
-      "steam_id": "76561198041252386",
-      "name": "NyxeonFox",
-      "elo": 1354.4,
-      "source": "gtr",
-      "gtr_rank": 322,
-      "gtr_points": 67906
-    },
-    {
-      "steam_id": "76561197960674552",
-      "name": "SnkyDerg",
-      "elo": 1354.0,
-      "source": "gtr",
-      "gtr_rank": 323,
-      "gtr_points": 67585
-    },
-    {
-      "steam_id": "76561198180736527",
-      "name": "Alastair Hatherly",
-      "elo": 1353.5,
-      "source": "gtr",
-      "gtr_rank": 324,
-      "gtr_points": 67282
-    },
-    {
-      "steam_id": "76561199589289774",
-      "name": "breadcrumb_",
-      "elo": 1353.1,
-      "source": "gtr",
-      "gtr_rank": 325,
-      "gtr_points": 67266
-    },
-    {
-      "steam_id": "76561198090085906",
-      "name": "Tedward",
-      "elo": 1352.7,
-      "source": "gtr",
-      "gtr_rank": 326,
-      "gtr_points": 67079
-    },
-    {
-      "steam_id": "76561198085817980",
-      "name": "ezterry",
-      "elo": 1352.2,
-      "source": "gtr",
-      "gtr_rank": 327,
-      "gtr_points": 66738
-    },
-    {
-      "steam_id": "76561198023561976",
-      "name": "Thundernerd",
-      "elo": 1351.4,
-      "source": "gtr",
-      "gtr_rank": 329,
-      "gtr_points": 66264
-    },
-    {
-      "steam_id": "76561198124786532",
-      "name": "IsMyNameDev",
-      "elo": 1350.9,
-      "source": "gtr",
-      "gtr_rank": 330,
-      "gtr_points": 66237
-    },
-    {
-      "steam_id": "76561198056329815",
-      "name": "TrubP02",
-      "elo": 1350.5,
-      "source": "gtr",
-      "gtr_rank": 331,
-      "gtr_points": 66183
-    },
-    {
-      "steam_id": "76561198451895679",
-      "name": "L3mmy",
-      "elo": 1350.1,
-      "source": "gtr",
-      "gtr_rank": 332,
-      "gtr_points": 65902
-    },
-    {
-      "steam_id": "76561198120481916",
-      "name": "TitaniumArc",
-      "elo": 1349.6,
-      "source": "gtr",
-      "gtr_rank": 333,
-      "gtr_points": 65744
-    },
-    {
-      "steam_id": "76561198054805282",
-      "name": "sixshooter_sam",
-      "elo": 1349.2,
-      "source": "gtr",
-      "gtr_rank": 334,
-      "gtr_points": 64968
-    },
-    {
-      "steam_id": "76561198140409041",
-      "name": "SkyPromp",
-      "elo": 1348.8,
-      "source": "gtr",
-      "gtr_rank": 335,
-      "gtr_points": 64696
-    },
-    {
-      "steam_id": "76561198086401089",
-      "name": "_Mackey_",
-      "elo": 1348.4,
-      "source": "gtr",
-      "gtr_rank": 336,
-      "gtr_points": 64635
-    },
-    {
-      "steam_id": "76561199200704576",
-      "name": "Urbster",
-      "elo": 1347.9,
-      "source": "gtr",
-      "gtr_rank": 337,
-      "gtr_points": 64581
-    },
-    {
-      "steam_id": "76561198030518760",
-      "name": "ActuallyRuben",
-      "elo": 1347.5,
-      "source": "gtr",
-      "gtr_rank": 338,
-      "gtr_points": 64094
-    },
-    {
-      "steam_id": "76561199558912285",
-      "name": "TreeWars",
-      "elo": 1347.1,
-      "source": "gtr",
-      "gtr_rank": 339,
-      "gtr_points": 64035
-    },
-    {
-      "steam_id": "76561197972257803",
-      "name": "misa",
-      "elo": 1346.7,
-      "source": "gtr",
-      "gtr_rank": 340,
-      "gtr_points": 64006
-    },
-    {
-      "steam_id": "76561198286325851",
-      "name": "LittleHetzy",
-      "elo": 1346.3,
-      "source": "gtr",
-      "gtr_rank": 341,
-      "gtr_points": 63901
-    },
-    {
-      "steam_id": "76561199105833064",
-      "name": "Hagavi",
-      "elo": 1345.8,
-      "source": "gtr",
-      "gtr_rank": 342,
-      "gtr_points": 63817
-    },
-    {
-      "steam_id": "76561198140981823",
-      "name": "Minixerces2116",
-      "elo": 1345.0,
-      "source": "gtr",
-      "gtr_rank": 344,
-      "gtr_points": 63585
-    },
-    {
-      "steam_id": "76561198162997396",
-      "name": "Jungle_Fury",
-      "elo": 1344.6,
-      "source": "gtr",
-      "gtr_rank": 345,
-      "gtr_points": 63536
-    },
-    {
-      "steam_id": "76561198156955177",
-      "name": "LocalDerpFace",
-      "elo": 1344.2,
-      "source": "gtr",
-      "gtr_rank": 346,
-      "gtr_points": 63402
-    },
-    {
-      "steam_id": "76561198013859526",
-      "name": "_𝖊𝖘𝖘𝖎𝖆⛧",
-      "elo": 1343.8,
-      "source": "gtr",
-      "gtr_rank": 347,
-      "gtr_points": 63177
-    },
-    {
-      "steam_id": "76561198354122361",
-      "name": "dtmittens",
-      "elo": 1343.4,
-      "source": "gtr",
-      "gtr_rank": 348,
-      "gtr_points": 62967
-    },
-    {
-      "steam_id": "76561197972506419",
-      "name": "the_overlord",
-      "elo": 1342.9,
-      "source": "gtr",
-      "gtr_rank": 349,
-      "gtr_points": 62782
-    },
-    {
-      "steam_id": "76561198092201808",
-      "name": "Spatial",
-      "elo": 1342.5,
-      "source": "gtr",
-      "gtr_rank": 350,
-      "gtr_points": 62053
-    },
-    {
-      "steam_id": "76561198958881478",
-      "name": "phrogrock",
-      "elo": 1341.7,
-      "source": "gtr",
-      "gtr_rank": 352,
-      "gtr_points": 61969
+      "gtr_rank": 287,
+      "gtr_points": 71704
     },
     {
       "steam_id": "76561197998425411",
       "name": "Telumehtar",
+      "elo": 1358.7,
+      "source": "gtr",
+      "gtr_rank": 288,
+      "gtr_points": 71688
+    },
+    {
+      "steam_id": "76561198041252386",
+      "name": "NyxeonFox",
+      "elo": 1357.7,
+      "source": "gtr",
+      "gtr_rank": 290,
+      "gtr_points": 71079
+    },
+    {
+      "steam_id": "76561198120917242",
+      "name": "DiamonDoughnut",
+      "elo": 1357.2,
+      "source": "gtr",
+      "gtr_rank": 291,
+      "gtr_points": 71051
+    },
+    {
+      "steam_id": "76561199229647570",
+      "name": "jabob2112",
+      "elo": 1356.7,
+      "source": "gtr",
+      "gtr_rank": 292,
+      "gtr_points": 71041
+    },
+    {
+      "steam_id": "76561198807977257",
+      "name": "hostile",
+      "elo": 1356.2,
+      "source": "gtr",
+      "gtr_rank": 293,
+      "gtr_points": 70553
+    },
+    {
+      "steam_id": "76561198263625413",
+      "name": "kardnic",
+      "elo": 1355.1,
+      "source": "gtr",
+      "gtr_rank": 295,
+      "gtr_points": 70313
+    },
+    {
+      "steam_id": "76561198317091382",
+      "name": "Tj1611",
+      "elo": 1354.6,
+      "source": "gtr",
+      "gtr_rank": 296,
+      "gtr_points": 70080
+    },
+    {
+      "steam_id": "76561198190766586",
+      "name": "Cubic_daredevil",
+      "elo": 1354.1,
+      "source": "gtr",
+      "gtr_rank": 297,
+      "gtr_points": 70006
+    },
+    {
+      "steam_id": "76561199229275180",
+      "name": "Zakusa",
+      "elo": 1353.2,
+      "source": "gtr",
+      "gtr_rank": 299,
+      "gtr_points": 69972
+    },
+    {
+      "steam_id": "76561198086401089",
+      "name": "_Mackey_",
+      "elo": 1352.7,
+      "source": "gtr",
+      "gtr_rank": 300,
+      "gtr_points": 69887
+    },
+    {
+      "steam_id": "76561198007633898",
+      "name": "Der-KÖ",
+      "elo": 1352.2,
+      "source": "gtr",
+      "gtr_rank": 301,
+      "gtr_points": 69744
+    },
+    {
+      "steam_id": "76561197960674552",
+      "name": "SnkyDerg",
+      "elo": 1351.7,
+      "source": "gtr",
+      "gtr_rank": 302,
+      "gtr_points": 69511
+    },
+    {
+      "steam_id": "76561197975007714",
+      "name": "ArrrT",
+      "elo": 1351.2,
+      "source": "gtr",
+      "gtr_rank": 303,
+      "gtr_points": 69218
+    },
+    {
+      "steam_id": "76561198130056087",
+      "name": "Amystika",
+      "elo": 1350.7,
+      "source": "gtr",
+      "gtr_rank": 304,
+      "gtr_points": 68944
+    },
+    {
+      "steam_id": "76561199014646093",
+      "name": "Anxietea Fox",
+      "elo": 1350.2,
+      "source": "gtr",
+      "gtr_rank": 305,
+      "gtr_points": 68821
+    },
+    {
+      "steam_id": "76561198135377787",
+      "name": "Felislazuli",
+      "elo": 1349.7,
+      "source": "gtr",
+      "gtr_rank": 306,
+      "gtr_points": 68615
+    },
+    {
+      "steam_id": "76561198420124760",
+      "name": "orang",
+      "elo": 1348.8,
+      "source": "gtr",
+      "gtr_rank": 308,
+      "gtr_points": 68424
+    },
+    {
+      "steam_id": "76561199014850973",
+      "name": "MinMag",
+      "elo": 1348.3,
+      "source": "gtr",
+      "gtr_rank": 309,
+      "gtr_points": 68304
+    },
+    {
+      "steam_id": "76561198317089945",
+      "name": "ThePetersson",
+      "elo": 1347.8,
+      "source": "gtr",
+      "gtr_rank": 310,
+      "gtr_points": 67928
+    },
+    {
+      "steam_id": "76561198030518760",
+      "name": "ActuallyRuben",
+      "elo": 1347.4,
+      "source": "gtr",
+      "gtr_rank": 311,
+      "gtr_points": 67482
+    },
+    {
+      "steam_id": "76561198180736527",
+      "name": "Alastair Hatherly",
+      "elo": 1346.9,
+      "source": "gtr",
+      "gtr_rank": 312,
+      "gtr_points": 67301
+    },
+    {
+      "steam_id": "76561198090085906",
+      "name": "Tedward",
+      "elo": 1346.4,
+      "source": "gtr",
+      "gtr_rank": 313,
+      "gtr_points": 67059
+    },
+    {
+      "steam_id": "76561199589289774",
+      "name": "breadcrumb_",
+      "elo": 1345.9,
+      "source": "gtr",
+      "gtr_rank": 314,
+      "gtr_points": 66895
+    },
+    {
+      "steam_id": "76561198085817980",
+      "name": "ezterry",
+      "elo": 1345.5,
+      "source": "gtr",
+      "gtr_rank": 315,
+      "gtr_points": 66716
+    },
+    {
+      "steam_id": "76561198124786532",
+      "name": "IsMyNameDev",
+      "elo": 1344.5,
+      "source": "gtr",
+      "gtr_rank": 317,
+      "gtr_points": 66689
+    },
+    {
+      "steam_id": "76561198056329815",
+      "name": "TrubP02",
+      "elo": 1344.1,
+      "source": "gtr",
+      "gtr_rank": 318,
+      "gtr_points": 66358
+    },
+    {
+      "steam_id": "76561198023561976",
+      "name": "Thundernerd",
+      "elo": 1343.6,
+      "source": "gtr",
+      "gtr_rank": 319,
+      "gtr_points": 66248
+    },
+    {
+      "steam_id": "76561198120481916",
+      "name": "TitaniumArc",
+      "elo": 1343.1,
+      "source": "gtr",
+      "gtr_rank": 320,
+      "gtr_points": 65870
+    },
+    {
+      "steam_id": "76561198054805282",
+      "name": "sixshooter_sam",
+      "elo": 1342.7,
+      "source": "gtr",
+      "gtr_rank": 321,
+      "gtr_points": 64936
+    },
+    {
+      "steam_id": "76561198451895679",
+      "name": "L3mmy",
+      "elo": 1342.2,
+      "source": "gtr",
+      "gtr_rank": 322,
+      "gtr_points": 64912
+    },
+    {
+      "steam_id": "76561199105833064",
+      "name": "Hagavi",
+      "elo": 1341.8,
+      "source": "gtr",
+      "gtr_rank": 323,
+      "gtr_points": 64673
+    },
+    {
+      "steam_id": "76561199200704576",
+      "name": "Urbster",
       "elo": 1341.3,
       "source": "gtr",
-      "gtr_rank": 353,
-      "gtr_points": 61860
+      "gtr_rank": 324,
+      "gtr_points": 64503
+    },
+    {
+      "steam_id": "76561198140409041",
+      "name": "SkyPromp",
+      "elo": 1340.9,
+      "source": "gtr",
+      "gtr_rank": 325,
+      "gtr_points": 64483
+    },
+    {
+      "steam_id": "76561198286325851",
+      "name": "LittleHetzy",
+      "elo": 1340.4,
+      "source": "gtr",
+      "gtr_rank": 326,
+      "gtr_points": 64149
+    },
+    {
+      "steam_id": "76561198162997396",
+      "name": "Jungle_Fury",
+      "elo": 1339.9,
+      "source": "gtr",
+      "gtr_rank": 327,
+      "gtr_points": 64010
+    },
+    {
+      "steam_id": "76561199558912285",
+      "name": "TreeWars",
+      "elo": 1339.5,
+      "source": "gtr",
+      "gtr_rank": 328,
+      "gtr_points": 63936
+    },
+    {
+      "steam_id": "76561198140981823",
+      "name": "Minixerces2116",
+      "elo": 1339.0,
+      "source": "gtr",
+      "gtr_rank": 329,
+      "gtr_points": 63628
+    },
+    {
+      "steam_id": "76561198156955177",
+      "name": "LocalDerpFace",
+      "elo": 1338.6,
+      "source": "gtr",
+      "gtr_rank": 330,
+      "gtr_points": 63390
+    },
+    {
+      "steam_id": "76561198013859526",
+      "name": "_𝖊𝖘𝖘𝖎𝖆⛧",
+      "elo": 1338.2,
+      "source": "gtr",
+      "gtr_rank": 331,
+      "gtr_points": 63349
+    },
+    {
+      "steam_id": "76561198354122361",
+      "name": "dtmittens",
+      "elo": 1337.7,
+      "source": "gtr",
+      "gtr_rank": 332,
+      "gtr_points": 63082
+    },
+    {
+      "steam_id": "76561198092201808",
+      "name": "Spatial",
+      "elo": 1337.3,
+      "source": "gtr",
+      "gtr_rank": 333,
+      "gtr_points": 62180
     },
     {
       "steam_id": "76561199731808063",
       "name": "Yksdjcj",
-      "elo": 1340.9,
+      "elo": 1336.4,
       "source": "gtr",
-      "gtr_rank": 354,
-      "gtr_points": 61337
+      "gtr_rank": 335,
+      "gtr_points": 61802
+    },
+    {
+      "steam_id": "76561198958881478",
+      "name": "phrogrock",
+      "elo": 1335.9,
+      "source": "gtr",
+      "gtr_rank": 336,
+      "gtr_points": 61450
     },
     {
       "steam_id": "76561199536251255",
       "name": "Ollie_May13",
-      "elo": 1340.5,
+      "elo": 1335.5,
       "source": "gtr",
-      "gtr_rank": 355,
-      "gtr_points": 61330
+      "gtr_rank": 337,
+      "gtr_points": 61348
     },
     {
       "steam_id": "76561198004477733",
       "name": "ElectricCaveman",
-      "elo": 1340.1,
+      "elo": 1335.1,
       "source": "gtr",
-      "gtr_rank": 356,
-      "gtr_points": 60662
-    },
-    {
-      "steam_id": "76561198361290311",
-      "name": "mikk253u",
-      "elo": 1339.7,
-      "source": "gtr",
-      "gtr_rank": 357,
-      "gtr_points": 60499
-    },
-    {
-      "steam_id": "76561199814934076",
-      "name": "Milkaholic",
-      "elo": 1339.3,
-      "source": "gtr",
-      "gtr_rank": 358,
-      "gtr_points": 60429
-    },
-    {
-      "steam_id": "76561198019625761",
-      "name": "AesirMouse",
-      "elo": 1338.9,
-      "source": "gtr",
-      "gtr_rank": 359,
-      "gtr_points": 58757
-    },
-    {
-      "steam_id": "76561198077780660",
-      "name": "A_Cooler_Box",
-      "elo": 1338.5,
-      "source": "gtr",
-      "gtr_rank": 360,
-      "gtr_points": 58095
+      "gtr_rank": 338,
+      "gtr_points": 61081
     },
     {
       "steam_id": "76561198276970291",
       "name": "PrivacyFailure",
-      "elo": 1338.1,
+      "elo": 1334.6,
       "source": "gtr",
-      "gtr_rank": 361,
-      "gtr_points": 57996
+      "gtr_rank": 339,
+      "gtr_points": 60788
+    },
+    {
+      "steam_id": "76561197972506419",
+      "name": "the_overlord",
+      "elo": 1334.2,
+      "source": "gtr",
+      "gtr_rank": 340,
+      "gtr_points": 60760
+    },
+    {
+      "steam_id": "76561198361290311",
+      "name": "mikk253u",
+      "elo": 1333.8,
+      "source": "gtr",
+      "gtr_rank": 341,
+      "gtr_points": 60487
+    },
+    {
+      "steam_id": "76561198077780660",
+      "name": "A_Cooler_Box",
+      "elo": 1333.3,
+      "source": "gtr",
+      "gtr_rank": 342,
+      "gtr_points": 58769
+    },
+    {
+      "steam_id": "76561198019625761",
+      "name": "AesirMouse",
+      "elo": 1332.9,
+      "source": "gtr",
+      "gtr_rank": 343,
+      "gtr_points": 58760
     },
     {
       "steam_id": "76561198308080027",
       "name": "Avidos",
-      "elo": 1337.7,
+      "elo": 1332.5,
       "source": "gtr",
-      "gtr_rank": 362,
-      "gtr_points": 57255
-    },
-    {
-      "steam_id": "76561198155560837",
-      "name": "Rhysling",
-      "elo": 1336.6,
-      "source": "gtr",
-      "gtr_rank": 365,
-      "gtr_points": 54992
-    },
-    {
-      "steam_id": "76561198049138765",
-      "name": "EyesOnly",
-      "elo": 1336.2,
-      "source": "gtr",
-      "gtr_rank": 366,
-      "gtr_points": 54901
-    },
-    {
-      "steam_id": "76561197990268591",
-      "name": "Daceda",
-      "elo": 1335.8,
-      "source": "gtr",
-      "gtr_rank": 367,
-      "gtr_points": 54886
-    },
-    {
-      "steam_id": "76561198054891524",
-      "name": "Maki",
-      "elo": 1335.4,
-      "source": "gtr",
-      "gtr_rank": 368,
-      "gtr_points": 54842
-    },
-    {
-      "steam_id": "76561198036444079",
-      "name": "Zunkusem",
-      "elo": 1335.0,
-      "source": "gtr",
-      "gtr_rank": 369,
-      "gtr_points": 54725
-    },
-    {
-      "steam_id": "76561198048057332",
-      "name": "Drewcifer344",
-      "elo": 1335.0,
-      "source": "gtr",
-      "gtr_rank": 369,
-      "gtr_points": 54725
-    },
-    {
-      "steam_id": "76561199085459807",
-      "name": "Streboli",
-      "elo": 1334.2,
-      "source": "gtr",
-      "gtr_rank": 371,
-      "gtr_points": 54304
-    },
-    {
-      "steam_id": "76561198093330364",
-      "name": "BoredFreak",
-      "elo": 1333.8,
-      "source": "gtr",
-      "gtr_rank": 372,
-      "gtr_points": 54165
-    },
-    {
-      "steam_id": "76561198743425933",
-      "name": "CanFindTheWater",
-      "elo": 1333.5,
-      "source": "gtr",
-      "gtr_rank": 373,
-      "gtr_points": 53950
-    },
-    {
-      "steam_id": "76561198725117658",
-      "name": "xREAPERx",
-      "elo": 1333.1,
-      "source": "gtr",
-      "gtr_rank": 374,
-      "gtr_points": 53254
-    },
-    {
-      "steam_id": "76561197974722520",
-      "name": "SpaltKinn",
-      "elo": 1332.7,
-      "source": "gtr",
-      "gtr_rank": 375,
-      "gtr_points": 53033
+      "gtr_rank": 344,
+      "gtr_points": 57345
     },
     {
       "steam_id": "76561198014810843",
       "name": "BjoernBaer",
-      "elo": 1332.3,
+      "elo": 1332.0,
       "source": "gtr",
-      "gtr_rank": 376,
-      "gtr_points": 53017
-    },
-    {
-      "steam_id": "76561197993961978",
-      "name": "Olee",
-      "elo": 1331.9,
-      "source": "gtr",
-      "gtr_rank": 377,
-      "gtr_points": 52955
-    },
-    {
-      "steam_id": "76561199585536041",
-      "name": "Bola",
-      "elo": 1331.6,
-      "source": "gtr",
-      "gtr_rank": 378,
-      "gtr_points": 52909
+      "gtr_rank": 345,
+      "gtr_points": 57277
     },
     {
       "steam_id": "76561198014702667",
       "name": "Sigma Richards",
-      "elo": 1331.2,
+      "elo": 1331.6,
       "source": "gtr",
-      "gtr_rank": 379,
-      "gtr_points": 52727
-    },
-    {
-      "steam_id": "76561199152009769",
-      "name": "ItGnu3",
-      "elo": 1330.8,
-      "source": "gtr",
-      "gtr_rank": 380,
-      "gtr_points": 52657
-    },
-    {
-      "steam_id": "76561199890574393",
-      "name": "Barn",
-      "elo": 1330.4,
-      "source": "gtr",
-      "gtr_rank": 381,
-      "gtr_points": 52480
-    },
-    {
-      "steam_id": "76561198004413616",
-      "name": "SpinkyDinkyDonky",
-      "elo": 1330.1,
-      "source": "gtr",
-      "gtr_rank": 382,
-      "gtr_points": 52017
-    },
-    {
-      "steam_id": "76561197970302700",
-      "name": "Wyz1324",
-      "elo": 1329.7,
-      "source": "gtr",
-      "gtr_rank": 383,
-      "gtr_points": 51737
-    },
-    {
-      "steam_id": "76561197963251592",
-      "name": "Antler",
-      "elo": 1329.3,
-      "source": "gtr",
-      "gtr_rank": 384,
-      "gtr_points": 51735
-    },
-    {
-      "steam_id": "76561198126467050",
-      "name": "it_is_nic",
-      "elo": 1328.9,
-      "source": "gtr",
-      "gtr_rank": 385,
-      "gtr_points": 51709
-    },
-    {
-      "steam_id": "76561198387331400",
-      "name": "HighPing_Enjoyer",
-      "elo": 1328.6,
-      "source": "gtr",
-      "gtr_rank": 386,
-      "gtr_points": 51435
-    },
-    {
-      "steam_id": "76561198253344254",
-      "name": "Master",
-      "elo": 1328.2,
-      "source": "gtr",
-      "gtr_rank": 387,
-      "gtr_points": 51393
-    },
-    {
-      "steam_id": "76561198332424767",
-      "name": "UltraBad",
-      "elo": 1327.8,
-      "source": "gtr",
-      "gtr_rank": 388,
-      "gtr_points": 51166
-    },
-    {
-      "steam_id": "76561199736254953",
-      "name": "AAredstone",
-      "elo": 1327.5,
-      "source": "gtr",
-      "gtr_rank": 389,
-      "gtr_points": 50462
+      "gtr_rank": 346,
+      "gtr_points": 57208
     },
     {
       "steam_id": "76561198002660405",
       "name": "Major",
-      "elo": 1327.1,
+      "elo": 1330.8,
       "source": "gtr",
-      "gtr_rank": 390,
-      "gtr_points": 50343
+      "gtr_rank": 348,
+      "gtr_points": 56417
     },
     {
-      "steam_id": "76561198313484529",
-      "name": "cat kitty cat cat (She/It)",
-      "elo": 1326.7,
+      "steam_id": "76561197990268591",
+      "name": "Daceda",
+      "elo": 1330.3,
       "source": "gtr",
-      "gtr_rank": 391,
-      "gtr_points": 50294
+      "gtr_rank": 349,
+      "gtr_points": 55147
     },
     {
-      "steam_id": "76561198263584714",
-      "name": "Taco",
-      "elo": 1326.0,
+      "steam_id": "76561198036444079",
+      "name": "Zunkusem",
+      "elo": 1329.9,
       "source": "gtr",
-      "gtr_rank": 393,
-      "gtr_points": 49793
+      "gtr_rank": 350,
+      "gtr_points": 55098
     },
     {
-      "steam_id": "76561198089108680",
-      "name": "[Z123] junkabroad",
-      "elo": 1325.7,
+      "steam_id": "76561198054891524",
+      "name": "Maki",
+      "elo": 1329.5,
       "source": "gtr",
-      "gtr_rank": 394,
-      "gtr_points": 49751
+      "gtr_rank": 351,
+      "gtr_points": 54942
     },
     {
-      "steam_id": "76561199224332390",
-      "name": "Shlabe",
-      "elo": 1325.3,
+      "steam_id": "76561198049138765",
+      "name": "EyesOnly",
+      "elo": 1329.1,
       "source": "gtr",
-      "gtr_rank": 395,
-      "gtr_points": 49328
+      "gtr_rank": 352,
+      "gtr_points": 54897
     },
     {
-      "steam_id": "76561198079648302",
-      "name": "[Pico]Zeref",
-      "elo": 1324.9,
+      "steam_id": "76561198155560837",
+      "name": "Rhysling",
+      "elo": 1328.2,
       "source": "gtr",
-      "gtr_rank": 396,
-      "gtr_points": 49130
+      "gtr_rank": 354,
+      "gtr_points": 54796
     },
     {
-      "steam_id": "76561198949291552",
-      "name": "Oscar_Vistrup",
-      "elo": 1324.6,
+      "steam_id": "76561198048057332",
+      "name": "Drewcifer344",
+      "elo": 1327.8,
       "source": "gtr",
-      "gtr_rank": 397,
-      "gtr_points": 48651
-    },
-    {
-      "steam_id": "76561197999123785",
-      "name": "[Newb] NightHawk475",
-      "elo": 1324.2,
-      "source": "gtr",
-      "gtr_rank": 398,
-      "gtr_points": 48647
-    },
-    {
-      "steam_id": "76561199166954751",
-      "name": "nugget2002",
-      "elo": 1323.9,
-      "source": "gtr",
-      "gtr_rank": 399,
-      "gtr_points": 48166
-    },
-    {
-      "steam_id": "76561199484111753",
-      "name": "Lahama_LP",
-      "elo": 1323.5,
-      "source": "gtr",
-      "gtr_rank": 400,
-      "gtr_points": 47782
+      "gtr_rank": 355,
+      "gtr_points": 54775
     },
     {
       "steam_id": "76561198041961495",
       "name": "hoho1000123",
-      "elo": 1322.8,
+      "elo": 1327.4,
       "source": "gtr",
-      "gtr_rank": 402,
-      "gtr_points": 47489
+      "gtr_rank": 356,
+      "gtr_points": 54282
+    },
+    {
+      "steam_id": "76561198093330364",
+      "name": "BoredFreak",
+      "elo": 1327.0,
+      "source": "gtr",
+      "gtr_rank": 357,
+      "gtr_points": 54158
+    },
+    {
+      "steam_id": "76561199085459807",
+      "name": "Streboli",
+      "elo": 1326.6,
+      "source": "gtr",
+      "gtr_rank": 358,
+      "gtr_points": 54142
+    },
+    {
+      "steam_id": "76561198743425933",
+      "name": "CanFindTheWater",
+      "elo": 1326.2,
+      "source": "gtr",
+      "gtr_rank": 359,
+      "gtr_points": 53990
+    },
+    {
+      "steam_id": "76561198332424767",
+      "name": "UltraBad",
+      "elo": 1325.8,
+      "source": "gtr",
+      "gtr_rank": 360,
+      "gtr_points": 53437
+    },
+    {
+      "steam_id": "76561198725117658",
+      "name": "xREAPERx",
+      "elo": 1325.4,
+      "source": "gtr",
+      "gtr_rank": 361,
+      "gtr_points": 53123
+    },
+    {
+      "steam_id": "76561199890574393",
+      "name": "Barn",
+      "elo": 1324.9,
+      "source": "gtr",
+      "gtr_rank": 362,
+      "gtr_points": 53073
+    },
+    {
+      "steam_id": "76561197974722520",
+      "name": "SpaltKinn",
+      "elo": 1324.5,
+      "source": "gtr",
+      "gtr_rank": 363,
+      "gtr_points": 52878
+    },
+    {
+      "steam_id": "76561199585536041",
+      "name": "Bola",
+      "elo": 1324.1,
+      "source": "gtr",
+      "gtr_rank": 364,
+      "gtr_points": 52802
+    },
+    {
+      "steam_id": "76561197993961978",
+      "name": "Olee",
+      "elo": 1323.7,
+      "source": "gtr",
+      "gtr_rank": 365,
+      "gtr_points": 52693
+    },
+    {
+      "steam_id": "76561199152009769",
+      "name": "ItGnu3",
+      "elo": 1323.3,
+      "source": "gtr",
+      "gtr_rank": 366,
+      "gtr_points": 52615
+    },
+    {
+      "steam_id": "76561198052578975",
+      "name": "Imagine",
+      "elo": 1322.9,
+      "source": "gtr",
+      "gtr_rank": 367,
+      "gtr_points": 52311
+    },
+    {
+      "steam_id": "76561198126467050",
+      "name": "it_is_nic",
+      "elo": 1322.5,
+      "source": "gtr",
+      "gtr_rank": 368,
+      "gtr_points": 51830
+    },
+    {
+      "steam_id": "76561197963251592",
+      "name": "Antler",
+      "elo": 1322.1,
+      "source": "gtr",
+      "gtr_rank": 369,
+      "gtr_points": 51758
+    },
+    {
+      "steam_id": "76561197970302700",
+      "name": "Wyz1324",
+      "elo": 1321.7,
+      "source": "gtr",
+      "gtr_rank": 370,
+      "gtr_points": 51757
+    },
+    {
+      "steam_id": "76561198387331400",
+      "name": "HighPing_Enjoyer",
+      "elo": 1321.3,
+      "source": "gtr",
+      "gtr_rank": 371,
+      "gtr_points": 51464
+    },
+    {
+      "steam_id": "76561198253344254",
+      "name": "Master",
+      "elo": 1320.9,
+      "source": "gtr",
+      "gtr_rank": 372,
+      "gtr_points": 51245
+    },
+    {
+      "steam_id": "76561198313484529",
+      "name": "cat kitty cat cat (She/It)",
+      "elo": 1320.1,
+      "source": "gtr",
+      "gtr_rank": 374,
+      "gtr_points": 50264
+    },
+    {
+      "steam_id": "76561198089108680",
+      "name": "junkabroad",
+      "elo": 1319.7,
+      "source": "gtr",
+      "gtr_rank": 375,
+      "gtr_points": 49807
+    },
+    {
+      "steam_id": "76561198263584714",
+      "name": "Taco",
+      "elo": 1319.3,
+      "source": "gtr",
+      "gtr_rank": 376,
+      "gtr_points": 49765
+    },
+    {
+      "steam_id": "76561199166954751",
+      "name": "nugget2002",
+      "elo": 1319.0,
+      "source": "gtr",
+      "gtr_rank": 377,
+      "gtr_points": 49493
+    },
+    {
+      "steam_id": "76561199736254953",
+      "name": "AAredstone",
+      "elo": 1318.6,
+      "source": "gtr",
+      "gtr_rank": 378,
+      "gtr_points": 49459
+    },
+    {
+      "steam_id": "76561199224332390",
+      "name": "Shlabe",
+      "elo": 1318.2,
+      "source": "gtr",
+      "gtr_rank": 379,
+      "gtr_points": 49286
+    },
+    {
+      "steam_id": "76561198079648302",
+      "name": "[Pico]Zeref",
+      "elo": 1317.8,
+      "source": "gtr",
+      "gtr_rank": 380,
+      "gtr_points": 49148
+    },
+    {
+      "steam_id": "76561198949291552",
+      "name": "Oscar_Vistrup",
+      "elo": 1317.4,
+      "source": "gtr",
+      "gtr_rank": 381,
+      "gtr_points": 48648
+    },
+    {
+      "steam_id": "76561197999123785",
+      "name": "[Newb] NightHawk475",
+      "elo": 1317.0,
+      "source": "gtr",
+      "gtr_rank": 382,
+      "gtr_points": 48598
     },
     {
       "steam_id": "76561199497846866",
       "name": "24jonah_",
-      "elo": 1322.4,
+      "elo": 1316.6,
       "source": "gtr",
-      "gtr_rank": 403,
-      "gtr_points": 47458
+      "gtr_rank": 383,
+      "gtr_points": 48123
     },
     {
-      "steam_id": "76561198094653583",
-      "name": "Epic_Doughnut",
-      "elo": 1322.1,
+      "steam_id": "76561199484111753",
+      "name": "Lahama_LP",
+      "elo": 1315.9,
       "source": "gtr",
-      "gtr_rank": 404,
-      "gtr_points": 47280
-    },
-    {
-      "steam_id": "76561198081123275",
-      "name": "Gr33Nature",
-      "elo": 1321.7,
-      "source": "gtr",
-      "gtr_rank": 405,
-      "gtr_points": 47142
-    },
-    {
-      "steam_id": "76561198042638111",
-      "name": "Sir AL",
-      "elo": 1321.4,
-      "source": "gtr",
-      "gtr_rank": 406,
-      "gtr_points": 47111
+      "gtr_rank": 385,
+      "gtr_points": 47736
     },
     {
       "steam_id": "76561198017636121",
       "name": "Nolen Faust",
-      "elo": 1321.0,
+      "elo": 1315.5,
       "source": "gtr",
-      "gtr_rank": 407,
-      "gtr_points": 47093
+      "gtr_rank": 386,
+      "gtr_points": 47321
+    },
+    {
+      "steam_id": "76561198094653583",
+      "name": "Epic_Doughnut",
+      "elo": 1315.1,
+      "source": "gtr",
+      "gtr_rank": 387,
+      "gtr_points": 47270
+    },
+    {
+      "steam_id": "76561198081123275",
+      "name": "Gr33Nature",
+      "elo": 1314.7,
+      "source": "gtr",
+      "gtr_rank": 388,
+      "gtr_points": 47149
+    },
+    {
+      "steam_id": "76561198042638111",
+      "name": "Sir AL",
+      "elo": 1314.3,
+      "source": "gtr",
+      "gtr_rank": 389,
+      "gtr_points": 47064
     },
     {
       "steam_id": "76561198126778879",
       "name": "Gleitsi™",
-      "elo": 1320.7,
+      "elo": 1313.9,
       "source": "gtr",
-      "gtr_rank": 408,
-      "gtr_points": 46520
+      "gtr_rank": 390,
+      "gtr_points": 46551
     },
     {
       "steam_id": "76561198262407406",
       "name": "<#DE3163><i><u> |͓̽Draugur",
-      "elo": 1320.3,
+      "elo": 1313.6,
       "source": "gtr",
-      "gtr_rank": 409,
-      "gtr_points": 46369
-    },
-    {
-      "steam_id": "76561199136560342",
-      "name": "SouthMango",
-      "elo": 1320.0,
-      "source": "gtr",
-      "gtr_rank": 410,
-      "gtr_points": 44519
-    },
-    {
-      "steam_id": "76561198049199703",
-      "name": "ChefShadow94",
-      "elo": 1319.6,
-      "source": "gtr",
-      "gtr_rank": 411,
-      "gtr_points": 44127
-    },
-    {
-      "steam_id": "76561198745965008",
-      "name": "htamtac",
-      "elo": 1319.3,
-      "source": "gtr",
-      "gtr_rank": 412,
-      "gtr_points": 43193
-    },
-    {
-      "steam_id": "76561199115219698",
-      "name": "NyxTheVixen",
-      "elo": 1318.9,
-      "source": "gtr",
-      "gtr_rank": 413,
-      "gtr_points": 42800
-    },
-    {
-      "steam_id": "76561199529631435",
-      "name": "Zeepkist Showdown",
-      "elo": 1318.6,
-      "source": "gtr",
-      "gtr_rank": 414,
-      "gtr_points": 42531
-    },
-    {
-      "steam_id": "76561198016651241",
-      "name": "Locktrap",
-      "elo": 1318.2,
-      "source": "gtr",
-      "gtr_rank": 415,
-      "gtr_points": 42515
-    },
-    {
-      "steam_id": "76561198347675277",
-      "name": "Maestro Pineapple",
-      "elo": 1317.9,
-      "source": "gtr",
-      "gtr_rank": 416,
-      "gtr_points": 41768
-    },
-    {
-      "steam_id": "76561198052738789",
-      "name": "Franky1811",
-      "elo": 1317.6,
-      "source": "gtr",
-      "gtr_rank": 417,
-      "gtr_points": 41570
+      "gtr_rank": 391,
+      "gtr_points": 46335
     },
     {
       "steam_id": "76561198317969885",
       "name": "Nepla",
-      "elo": 1317.2,
+      "elo": 1313.2,
       "source": "gtr",
-      "gtr_rank": 418,
-      "gtr_points": 40265
+      "gtr_rank": 392,
+      "gtr_points": 44856
     },
     {
-      "steam_id": "76561199059647396",
-      "name": "The Witch",
-      "elo": 1316.9,
+      "steam_id": "76561199136560342",
+      "name": "SouthMango",
+      "elo": 1312.8,
       "source": "gtr",
-      "gtr_rank": 419,
-      "gtr_points": 40258
+      "gtr_rank": 393,
+      "gtr_points": 44534
     },
     {
-      "steam_id": "76561199243964036",
-      "name": "Gamer_boi9164",
-      "elo": 1316.5,
+      "steam_id": "76561198049199703",
+      "name": "ChefShadow94",
+      "elo": 1312.4,
       "source": "gtr",
-      "gtr_rank": 420,
-      "gtr_points": 39667
+      "gtr_rank": 394,
+      "gtr_points": 44130
     },
     {
-      "steam_id": "76561199010274208",
-      "name": "Karl Lauterbach",
-      "elo": 1316.2,
+      "steam_id": "76561199115219698",
+      "name": "NyxTheVixen",
+      "elo": 1312.1,
       "source": "gtr",
-      "gtr_rank": 421,
-      "gtr_points": 38749
+      "gtr_rank": 395,
+      "gtr_points": 42692
     },
     {
-      "steam_id": "76561199048581685",
-      "name": "Max onetappen",
-      "elo": 1315.9,
+      "steam_id": "76561198016651241",
+      "name": "Locktrap",
+      "elo": 1311.7,
       "source": "gtr",
-      "gtr_rank": 422,
-      "gtr_points": 38189
+      "gtr_rank": 396,
+      "gtr_points": 42576
     },
     {
-      "steam_id": "76561198020470724",
-      "name": "LightsTune",
-      "elo": 1315.5,
+      "steam_id": "76561199529631435",
+      "name": "Zeepkist Showdown",
+      "elo": 1311.3,
       "source": "gtr",
-      "gtr_rank": 423,
-      "gtr_points": 37303
-    },
-    {
-      "steam_id": "76561198042034474",
-      "name": "BLKY",
-      "elo": 1314.9,
-      "source": "gtr",
-      "gtr_rank": 425,
-      "gtr_points": 37021
+      "gtr_rank": 397,
+      "gtr_points": 42443
     },
     {
       "steam_id": "76561198109577854",
       "name": "SaltyPenguin",
-      "elo": 1314.5,
+      "elo": 1311.0,
       "source": "gtr",
-      "gtr_rank": 426,
-      "gtr_points": 36907
+      "gtr_rank": 398,
+      "gtr_points": 42203
     },
     {
-      "steam_id": "76561199150037473",
-      "name": "Felis Timon Felix",
-      "elo": 1314.2,
-      "source": "gtr",
-      "gtr_rank": 427,
-      "gtr_points": 36768
-    },
-    {
-      "steam_id": "76561198412336996",
-      "name": "SquishiFox",
-      "elo": 1313.8,
-      "source": "gtr",
-      "gtr_rank": 428,
-      "gtr_points": 36022
-    },
-    {
-      "steam_id": "76561198811535392",
-      "name": "cyberpunkninja",
-      "elo": 1313.5,
-      "source": "gtr",
-      "gtr_rank": 429,
-      "gtr_points": 35845
-    },
-    {
-      "steam_id": "76561198958337176",
-      "name": "[SCH1]Schwambulin",
-      "elo": 1313.2,
-      "source": "gtr",
-      "gtr_rank": 430,
-      "gtr_points": 35252
-    },
-    {
-      "steam_id": "76561198179988345",
-      "name": "Onigirikatze",
-      "elo": 1312.9,
-      "source": "gtr",
-      "gtr_rank": 431,
-      "gtr_points": 35210
-    },
-    {
-      "steam_id": "76561199133373930",
-      "name": "MrFumbleFinger",
-      "elo": 1312.5,
-      "source": "gtr",
-      "gtr_rank": 432,
-      "gtr_points": 34800
-    },
-    {
-      "steam_id": "76561198209946185",
-      "name": "Diaspielt",
-      "elo": 1312.2,
-      "source": "gtr",
-      "gtr_rank": 433,
-      "gtr_points": 33818
-    },
-    {
-      "steam_id": "76561198274155207",
-      "name": "delet yourself",
-      "elo": 1311.9,
-      "source": "gtr",
-      "gtr_rank": 434,
-      "gtr_points": 32906
-    },
-    {
-      "steam_id": "76561199230635532",
-      "name": "Fuzzyrhino",
-      "elo": 1311.5,
-      "source": "gtr",
-      "gtr_rank": 435,
-      "gtr_points": 32528
-    },
-    {
-      "steam_id": "76561198415489706",
-      "name": "Arbee",
-      "elo": 1311.2,
-      "source": "gtr",
-      "gtr_rank": 436,
-      "gtr_points": 32442
-    },
-    {
-      "steam_id": "76561198026815253",
-      "name": "Bolognese",
-      "elo": 1310.9,
-      "source": "gtr",
-      "gtr_rank": 437,
-      "gtr_points": 32152
-    },
-    {
-      "steam_id": "76561199246286043",
-      "name": "[MRBL]dave.ahlersmeyer",
+      "steam_id": "76561198042034474",
+      "name": "BLKY",
       "elo": 1310.6,
       "source": "gtr",
-      "gtr_rank": 438,
-      "gtr_points": 31598
+      "gtr_rank": 399,
+      "gtr_points": 42197
     },
     {
-      "steam_id": "76561198118497564",
-      "name": "Revenge Monkey",
+      "steam_id": "76561198347675277",
+      "name": "Maestro Pineapple",
       "elo": 1310.2,
       "source": "gtr",
-      "gtr_rank": 439,
-      "gtr_points": 31588
+      "gtr_rank": 400,
+      "gtr_points": 41810
     },
     {
-      "steam_id": "76561198041704812",
-      "name": "Pigmyninja",
-      "elo": 1309.9,
+      "steam_id": "76561198052738789",
+      "name": "Franky1811",
+      "elo": 1309.8,
       "source": "gtr",
-      "gtr_rank": 440,
-      "gtr_points": 31166
-    },
-    {
-      "steam_id": "76561198294435762",
-      "name": "Sherlock Homeless",
-      "elo": 1309.6,
-      "source": "gtr",
-      "gtr_rank": 441,
-      "gtr_points": 30296
-    },
-    {
-      "steam_id": "76561198134135118",
-      "name": "Bendz2012",
-      "elo": 1309.3,
-      "source": "gtr",
-      "gtr_rank": 442,
-      "gtr_points": 29336
-    },
-    {
-      "steam_id": "76561198054177763",
-      "name": "MadZitrone",
-      "elo": 1308.9,
-      "source": "gtr",
-      "gtr_rank": 443,
-      "gtr_points": 29036
-    },
-    {
-      "steam_id": "76561199446411306",
-      "name": "GoldStar184",
-      "elo": 1308.6,
-      "source": "gtr",
-      "gtr_rank": 444,
-      "gtr_points": 28908
-    },
-    {
-      "steam_id": "76561199807074878",
-      "name": "calebmcr",
-      "elo": 1308.3,
-      "source": "gtr",
-      "gtr_rank": 445,
-      "gtr_points": 28730
-    },
-    {
-      "steam_id": "76561197988851299",
-      "name": "Don_E [GER]",
-      "elo": 1308.0,
-      "source": "gtr",
-      "gtr_rank": 446,
-      "gtr_points": 28325
-    },
-    {
-      "steam_id": "76561198907410596",
-      "name": "Inkats",
-      "elo": 1307.7,
-      "source": "gtr",
-      "gtr_rank": 447,
-      "gtr_points": 28122
+      "gtr_rank": 401,
+      "gtr_points": 41635
     },
     {
       "steam_id": "76561199183573330",
       "name": "Mountain Creature",
+      "elo": 1309.5,
+      "source": "gtr",
+      "gtr_rank": 402,
+      "gtr_points": 40169
+    },
+    {
+      "steam_id": "76561199059647396",
+      "name": "The Witch",
+      "elo": 1309.1,
+      "source": "gtr",
+      "gtr_rank": 403,
+      "gtr_points": 40049
+    },
+    {
+      "steam_id": "76561199243964036",
+      "name": "Gamer_boi9164",
+      "elo": 1308.7,
+      "source": "gtr",
+      "gtr_rank": 404,
+      "gtr_points": 39687
+    },
+    {
+      "steam_id": "76561199010274208",
+      "name": "Karl Lauterbach",
+      "elo": 1308.4,
+      "source": "gtr",
+      "gtr_rank": 405,
+      "gtr_points": 38836
+    },
+    {
+      "steam_id": "76561198017701700",
+      "name": "42Cliffside",
+      "elo": 1308.0,
+      "source": "gtr",
+      "gtr_rank": 406,
+      "gtr_points": 38533
+    },
+    {
+      "steam_id": "76561199048581685",
+      "name": "Max onetappen",
+      "elo": 1307.7,
+      "source": "gtr",
+      "gtr_rank": 407,
+      "gtr_points": 38306
+    },
+    {
+      "steam_id": "76561198020470724",
+      "name": "LightsTune",
       "elo": 1307.3,
       "source": "gtr",
-      "gtr_rank": 448,
-      "gtr_points": 27572
+      "gtr_rank": 408,
+      "gtr_points": 37337
     },
     {
-      "steam_id": "76561199048919798",
-      "name": "DragonTacoSauce",
-      "elo": 1307.0,
+      "steam_id": "76561199150037473",
+      "name": "Felis Timon Felix",
+      "elo": 1306.6,
       "source": "gtr",
-      "gtr_rank": 449,
-      "gtr_points": 26338
+      "gtr_rank": 410,
+      "gtr_points": 36778
     },
     {
-      "steam_id": "76561197997996314",
-      "name": "The P0lar Express!",
-      "elo": 1306.7,
+      "steam_id": "76561198412336996",
+      "name": "SquishiFox",
+      "elo": 1306.2,
       "source": "gtr",
-      "gtr_rank": 450,
-      "gtr_points": 26131
+      "gtr_rank": 411,
+      "gtr_points": 36195
     },
     {
-      "steam_id": "76561199346759399",
-      "name": "schoppesven",
-      "elo": 1306.4,
+      "steam_id": "76561198958337176",
+      "name": "[SCH1]Schwambulin",
+      "elo": 1305.9,
       "source": "gtr",
-      "gtr_rank": 451,
-      "gtr_points": 25935
+      "gtr_rank": 412,
+      "gtr_points": 35243
     },
     {
-      "steam_id": "76561198800330044",
-      "name": "MarcusR2",
-      "elo": 1306.1,
+      "steam_id": "76561199133373930",
+      "name": "MrFumbleFinger",
+      "elo": 1305.5,
       "source": "gtr",
-      "gtr_rank": 452,
-      "gtr_points": 25600
+      "gtr_rank": 413,
+      "gtr_points": 34725
     },
     {
-      "steam_id": "76561198060553369",
-      "name": "[borg] Tobias",
-      "elo": 1305.8,
+      "steam_id": "76561199451242491",
+      "name": "super_speedy_sloth",
+      "elo": 1305.1,
       "source": "gtr",
-      "gtr_rank": 453,
-      "gtr_points": 24781
+      "gtr_rank": 414,
+      "gtr_points": 34018
+    },
+    {
+      "steam_id": "76561198209946185",
+      "name": "Diaspielt",
+      "elo": 1304.8,
+      "source": "gtr",
+      "gtr_rank": 415,
+      "gtr_points": 33126
+    },
+    {
+      "steam_id": "76561198274155207",
+      "name": "delet yourself",
+      "elo": 1304.4,
+      "source": "gtr",
+      "gtr_rank": 416,
+      "gtr_points": 32906
+    },
+    {
+      "steam_id": "76561198415489706",
+      "name": "Arbee",
+      "elo": 1304.1,
+      "source": "gtr",
+      "gtr_rank": 417,
+      "gtr_points": 32438
+    },
+    {
+      "steam_id": "76561199246286043",
+      "name": "[MRBL]dave.ahlersmeyer",
+      "elo": 1303.7,
+      "source": "gtr",
+      "gtr_rank": 418,
+      "gtr_points": 31905
+    },
+    {
+      "steam_id": "76561198026815253",
+      "name": "Bolognese",
+      "elo": 1303.4,
+      "source": "gtr",
+      "gtr_rank": 419,
+      "gtr_points": 31789
+    },
+    {
+      "steam_id": "76561198118497564",
+      "name": "Revenge Monkey",
+      "elo": 1303.0,
+      "source": "gtr",
+      "gtr_rank": 420,
+      "gtr_points": 31682
+    },
+    {
+      "steam_id": "76561199230635532",
+      "name": "Fuzzyrhino",
+      "elo": 1302.7,
+      "source": "gtr",
+      "gtr_rank": 421,
+      "gtr_points": 31483
+    },
+    {
+      "steam_id": "76561198041704812",
+      "name": "Pigmyninja",
+      "elo": 1302.3,
+      "source": "gtr",
+      "gtr_rank": 422,
+      "gtr_points": 31021
+    },
+    {
+      "steam_id": "76561198134135118",
+      "name": "Bendz2012",
+      "elo": 1302.0,
+      "source": "gtr",
+      "gtr_rank": 423,
+      "gtr_points": 30011
+    },
+    {
+      "steam_id": "76561199807074878",
+      "name": "calebmcr",
+      "elo": 1301.6,
+      "source": "gtr",
+      "gtr_rank": 424,
+      "gtr_points": 28957
+    },
+    {
+      "steam_id": "76561198054177763",
+      "name": "MadZitrone",
+      "elo": 1301.3,
+      "source": "gtr",
+      "gtr_rank": 425,
+      "gtr_points": 28952
+    },
+    {
+      "steam_id": "76561199446411306",
+      "name": "GoldStar184",
+      "elo": 1300.9,
+      "source": "gtr",
+      "gtr_rank": 426,
+      "gtr_points": 28912
+    },
+    {
+      "steam_id": "76561197988851299",
+      "name": "Don_E [GER]",
+      "elo": 1300.6,
+      "source": "gtr",
+      "gtr_rank": 427,
+      "gtr_points": 28206
     },
     {
       "steam_id": "76561198081032947",
       "name": "Flabort",
-      "elo": 1305.4,
+      "elo": 1300.2,
       "source": "gtr",
-      "gtr_rank": 454,
-      "gtr_points": 24480
+      "gtr_rank": 428,
+      "gtr_points": 27488
+    },
+    {
+      "steam_id": "76561198783819806",
+      "name": "runningbench14",
+      "elo": 1299.9,
+      "source": "gtr",
+      "gtr_rank": 429,
+      "gtr_points": 26858
+    },
+    {
+      "steam_id": "76561199048919798",
+      "name": "DragonTacoSauce",
+      "elo": 1299.5,
+      "source": "gtr",
+      "gtr_rank": 430,
+      "gtr_points": 26370
+    },
+    {
+      "steam_id": "76561197997996314",
+      "name": "The P0lar Express!",
+      "elo": 1299.2,
+      "source": "gtr",
+      "gtr_rank": 431,
+      "gtr_points": 26207
+    },
+    {
+      "steam_id": "76561199346759399",
+      "name": "schoppesven",
+      "elo": 1298.9,
+      "source": "gtr",
+      "gtr_rank": 432,
+      "gtr_points": 25871
+    },
+    {
+      "steam_id": "76561198800330044",
+      "name": "MarcusR2",
+      "elo": 1298.5,
+      "source": "gtr",
+      "gtr_rank": 433,
+      "gtr_points": 25576
+    },
+    {
+      "steam_id": "76561198060553369",
+      "name": "[borg] Tobias",
+      "elo": 1298.2,
+      "source": "gtr",
+      "gtr_rank": 434,
+      "gtr_points": 24690
     },
     {
       "steam_id": "76561198057032655",
       "name": "KingWolf",
-      "elo": 1305.1,
+      "elo": 1297.8,
       "source": "gtr",
-      "gtr_rank": 455,
-      "gtr_points": 24154
+      "gtr_rank": 435,
+      "gtr_points": 24262
     },
     {
       "steam_id": "76561198054127522",
       "name": "ModAddict",
-      "elo": 1304.8,
+      "elo": 1297.5,
       "source": "gtr",
-      "gtr_rank": 456,
-      "gtr_points": 23841
+      "gtr_rank": 436,
+      "gtr_points": 23608
+    },
+    {
+      "steam_id": "76561198052692860",
+      "name": "Sensei SaSa",
+      "elo": 1297.2,
+      "source": "gtr",
+      "gtr_rank": 437,
+      "gtr_points": 23489
     },
     {
       "steam_id": "76561198413756157",
       "name": "cesartrolly",
-      "elo": 1304.5,
+      "elo": 1296.8,
       "source": "gtr",
-      "gtr_rank": 457,
-      "gtr_points": 23497
-    },
-    {
-      "steam_id": "76561198129909222",
-      "name": "Cr4zZySlick",
-      "elo": 1304.2,
-      "source": "gtr",
-      "gtr_rank": 458,
-      "gtr_points": 23167
+      "gtr_rank": 438,
+      "gtr_points": 23471
     },
     {
       "steam_id": "76561197986051463",
       "name": "Strops",
-      "elo": 1303.9,
+      "elo": 1296.5,
       "source": "gtr",
-      "gtr_rank": 459,
-      "gtr_points": 23121
+      "gtr_rank": 439,
+      "gtr_points": 23430
     },
     {
       "steam_id": "76561198009967547",
       "name": "マイゴデス",
-      "elo": 1303.6,
+      "elo": 1296.1,
       "source": "gtr",
-      "gtr_rank": 460,
-      "gtr_points": 22330
+      "gtr_rank": 440,
+      "gtr_points": 23037
+    },
+    {
+      "steam_id": "76561198335579797",
+      "name": "MarcoMarcoo",
+      "elo": 1295.8,
+      "source": "gtr",
+      "gtr_rank": 441,
+      "gtr_points": 22976
+    },
+    {
+      "steam_id": "76561198311256175",
+      "name": "Topgear266",
+      "elo": 1295.5,
+      "source": "gtr",
+      "gtr_rank": 442,
+      "gtr_points": 22921
     },
     {
       "steam_id": "76561198153323577",
       "name": "BezariK",
-      "elo": 1302.9,
+      "elo": 1295.1,
       "source": "gtr",
-      "gtr_rank": 462,
-      "gtr_points": 22119
+      "gtr_rank": 443,
+      "gtr_points": 22332
+    },
+    {
+      "steam_id": "76561199135347488",
+      "name": "redfoxlol",
+      "elo": 1294.8,
+      "source": "gtr",
+      "gtr_rank": 444,
+      "gtr_points": 22301
     },
     {
       "steam_id": "76561198012329412",
       "name": "DKTV Falco",
-      "elo": 1302.6,
+      "elo": 1294.5,
       "source": "gtr",
-      "gtr_rank": 463,
-      "gtr_points": 21864
+      "gtr_rank": 445,
+      "gtr_points": 21999
     },
     {
       "steam_id": "76561199085755730",
       "name": "[CTR] YOYOKING47",
-      "elo": 1302.3,
+      "elo": 1294.1,
       "source": "gtr",
-      "gtr_rank": 464,
-      "gtr_points": 21165
-    },
-    {
-      "steam_id": "76561199628885992",
-      "name": "BouncyFrog",
-      "elo": 1302.0,
-      "source": "gtr",
-      "gtr_rank": 465,
-      "gtr_points": 20784
-    },
-    {
-      "steam_id": "76561199787187600",
-      "name": "Moggers united",
-      "elo": 1301.7,
-      "source": "gtr",
-      "gtr_rank": 466,
-      "gtr_points": 20605
+      "gtr_rank": 446,
+      "gtr_points": 21159
     },
     {
       "steam_id": "76561199013739930",
       "name": "Schwebse",
-      "elo": 1301.4,
+      "elo": 1293.8,
       "source": "gtr",
-      "gtr_rank": 467,
-      "gtr_points": 20538
+      "gtr_rank": 447,
+      "gtr_points": 21018
+    },
+    {
+      "steam_id": "76561199787187600",
+      "name": "Moggers united",
+      "elo": 1293.5,
+      "source": "gtr",
+      "gtr_rank": 448,
+      "gtr_points": 20513
     },
     {
       "steam_id": "76561197989316250",
       "name": "CosmicFrog",
-      "elo": 1301.1,
+      "elo": 1293.2,
       "source": "gtr",
-      "gtr_rank": 468,
-      "gtr_points": 20501
+      "gtr_rank": 449,
+      "gtr_points": 20509
     },
     {
-      "steam_id": "76561198068885599",
-      "name": "Spuzzle",
-      "elo": 1300.8,
+      "steam_id": "76561198377215080",
+      "name": "Venetate",
+      "elo": 1292.8,
       "source": "gtr",
-      "gtr_rank": 469,
-      "gtr_points": 19126
-    },
-    {
-      "steam_id": "76561198880350013",
-      "name": "Humanity_2021",
-      "elo": 1300.5,
-      "source": "gtr",
-      "gtr_rank": 470,
-      "gtr_points": 19036
+      "gtr_rank": 450,
+      "gtr_points": 19820
     },
     {
       "steam_id": "76561199522579142",
       "name": "?Nutmegs-Reprise-Reborn?",
-      "elo": 1300.2,
+      "elo": 1292.5,
       "source": "gtr",
-      "gtr_rank": 471,
-      "gtr_points": 19016
+      "gtr_rank": 451,
+      "gtr_points": 19028
     },
     {
-      "steam_id": "76561199825796864",
-      "name": "Bynzyldyhydeditoximonothaixatide",
-      "elo": 1299.9,
+      "steam_id": "76561198880350013",
+      "name": "Humanity_2021",
+      "elo": 1292.2,
       "source": "gtr",
-      "gtr_rank": 472,
-      "gtr_points": 17389
+      "gtr_rank": 452,
+      "gtr_points": 18930
+    },
+    {
+      "steam_id": "76561198068885599",
+      "name": "Spuzzle",
+      "elo": 1291.9,
+      "source": "gtr",
+      "gtr_rank": 453,
+      "gtr_points": 18832
+    },
+    {
+      "steam_id": "76561199628885992",
+      "name": "BouncyFrog",
+      "elo": 1291.5,
+      "source": "gtr",
+      "gtr_rank": 454,
+      "gtr_points": 18680
     },
     {
       "steam_id": "76561199204164429",
       "name": "wllgamer",
-      "elo": 1299.6,
+      "elo": 1291.2,
       "source": "gtr",
-      "gtr_rank": 473,
-      "gtr_points": 17203
-    },
-    {
-      "steam_id": "76561198105894037",
-      "name": "CalmestRaccoon",
-      "elo": 1299.3,
-      "source": "gtr",
-      "gtr_rank": 474,
-      "gtr_points": 17193
+      "gtr_rank": 455,
+      "gtr_points": 17399
     },
     {
       "steam_id": "76561198068090611",
       "name": "JusTLikeDani",
-      "elo": 1299.0,
+      "elo": 1290.9,
       "source": "gtr",
-      "gtr_rank": 475,
-      "gtr_points": 17066
+      "gtr_rank": 456,
+      "gtr_points": 17068
     },
     {
       "steam_id": "76561198082336556",
       "name": "DKTV_Sippy",
-      "elo": 1298.7,
+      "elo": 1290.6,
       "source": "gtr",
-      "gtr_rank": 476,
-      "gtr_points": 16433
+      "gtr_rank": 457,
+      "gtr_points": 16570
     },
     {
       "steam_id": "76561198044003554",
       "name": "Bnewton",
-      "elo": 1298.4,
+      "elo": 1290.2,
       "source": "gtr",
-      "gtr_rank": 477,
-      "gtr_points": 16315
+      "gtr_rank": 458,
+      "gtr_points": 16326
     },
     {
       "steam_id": "76561198141903602",
       "name": "ZultekZ [Twitch]",
-      "elo": 1298.1,
+      "elo": 1289.9,
       "source": "gtr",
-      "gtr_rank": 478,
-      "gtr_points": 16136
+      "gtr_rank": 459,
+      "gtr_points": 16173
+    },
+    {
+      "steam_id": "76561199040660636",
+      "name": "CrystalmASH",
+      "elo": 1289.6,
+      "source": "gtr",
+      "gtr_rank": 460,
+      "gtr_points": 16128
     },
     {
       "steam_id": "76561198062149587",
       "name": "Stryze",
-      "elo": 1297.8,
+      "elo": 1289.3,
       "source": "gtr",
-      "gtr_rank": 479,
-      "gtr_points": 15603
+      "gtr_rank": 461,
+      "gtr_points": 15629
     },
     {
       "steam_id": "76561198212677236",
       "name": "Tedpli",
-      "elo": 1297.5,
+      "elo": 1288.9,
       "source": "gtr",
-      "gtr_rank": 480,
-      "gtr_points": 15226
+      "gtr_rank": 462,
+      "gtr_points": 15198
     },
     {
       "steam_id": "76561198613152164",
       "name": "Eris <3",
-      "elo": 1297.2,
+      "elo": 1288.6,
       "source": "gtr",
-      "gtr_rank": 481,
-      "gtr_points": 14159
+      "gtr_rank": 463,
+      "gtr_points": 14068
+    },
+    {
+      "steam_id": "76561199629269680",
+      "name": "Sticker",
+      "elo": 1288.3,
+      "source": "gtr",
+      "gtr_rank": 464,
+      "gtr_points": 13674
     },
     {
       "steam_id": "76561199125260635",
       "name": "Just__play_yt",
-      "elo": 1296.9,
+      "elo": 1288.0,
       "source": "gtr",
-      "gtr_rank": 482,
-      "gtr_points": 13366
+      "gtr_rank": 465,
+      "gtr_points": 13304
     },
     {
       "steam_id": "76561198124868209",
       "name": "hermitwolf",
-      "elo": 1296.6,
+      "elo": 1287.7,
       "source": "gtr",
-      "gtr_rank": 483,
-      "gtr_points": 13207
+      "gtr_rank": 466,
+      "gtr_points": 13219
     },
     {
       "steam_id": "76561198019389377",
       "name": "ÉL Documente",
-      "elo": 1296.3,
+      "elo": 1287.4,
       "source": "gtr",
-      "gtr_rank": 484,
-      "gtr_points": 13142
+      "gtr_rank": 467,
+      "gtr_points": 13144
     },
     {
       "steam_id": "76561198034487649",
       "name": "r0ckon",
-      "elo": 1296.0,
+      "elo": 1287.0,
       "source": "gtr",
-      "gtr_rank": 485,
-      "gtr_points": 13100
+      "gtr_rank": 468,
+      "gtr_points": 13086
+    },
+    {
+      "steam_id": "76561198043457011",
+      "name": "Xenhoa",
+      "elo": 1286.7,
+      "source": "gtr",
+      "gtr_rank": 469,
+      "gtr_points": 12630
     },
     {
       "steam_id": "76561198115254469",
       "name": "Sak ma Dudol",
-      "elo": 1295.7,
+      "elo": 1286.4,
       "source": "gtr",
-      "gtr_rank": 486,
-      "gtr_points": 12715
-    },
-    {
-      "steam_id": "76561198749161990",
-      "name": "I_ernninja",
-      "elo": 1295.4,
-      "source": "gtr",
-      "gtr_rank": 487,
-      "gtr_points": 12474
+      "gtr_rank": 470,
+      "gtr_points": 12587
     },
     {
       "steam_id": "76561198094177325",
       "name": "Victor ZambrOvosky",
-      "elo": 1295.1,
+      "elo": 1286.1,
       "source": "gtr",
-      "gtr_rank": 488,
-      "gtr_points": 12252
+      "gtr_rank": 471,
+      "gtr_points": 12449
     },
     {
       "steam_id": "76561198119667212",
       "name": "iamlequebecois",
-      "elo": 1294.8,
+      "elo": 1285.8,
       "source": "gtr",
-      "gtr_rank": 489,
-      "gtr_points": 12177
-    },
-    {
-      "steam_id": "76561198148601607",
-      "name": "._.",
-      "elo": 1294.6,
-      "source": "gtr",
-      "gtr_rank": 490,
-      "gtr_points": 11223
+      "gtr_rank": 472,
+      "gtr_points": 12232
     },
     {
       "steam_id": "76561198026556065",
       "name": "Wraith",
-      "elo": 1294.3,
+      "elo": 1285.5,
       "source": "gtr",
-      "gtr_rank": 491,
-      "gtr_points": 11216
+      "gtr_rank": 473,
+      "gtr_points": 11152
+    },
+    {
+      "steam_id": "76561198013653753",
+      "name": "WallaceMarino",
+      "elo": 1285.2,
+      "source": "gtr",
+      "gtr_rank": 474,
+      "gtr_points": 10458
     },
     {
       "steam_id": "76561198147175605",
       "name": "󠀡󠀡᠌ ⁧⁧Thalli",
-      "elo": 1294.0,
+      "elo": 1284.9,
       "source": "gtr",
-      "gtr_rank": 492,
-      "gtr_points": 10407
+      "gtr_rank": 475,
+      "gtr_points": 10408
     },
     {
       "steam_id": "76561198040433215",
       "name": "zerokey1987",
-      "elo": 1293.7,
+      "elo": 1284.5,
       "source": "gtr",
-      "gtr_rank": 493,
-      "gtr_points": 10307
+      "gtr_rank": 476,
+      "gtr_points": 10280
     },
     {
       "steam_id": "76561199514668555",
       "name": "YEETKING",
-      "elo": 1293.4,
+      "elo": 1284.2,
       "source": "gtr",
-      "gtr_rank": 494,
-      "gtr_points": 10014
+      "gtr_rank": 477,
+      "gtr_points": 9893
     },
     {
       "steam_id": "76561198076530307",
       "name": "Shuffle21",
-      "elo": 1293.1,
+      "elo": 1283.9,
       "source": "gtr",
-      "gtr_rank": 495,
-      "gtr_points": 9724
+      "gtr_rank": 478,
+      "gtr_points": 9693
     },
     {
       "steam_id": "76561198492091555",
       "name": "stebob",
-      "elo": 1292.8,
+      "elo": 1283.6,
       "source": "gtr",
-      "gtr_rank": 496,
-      "gtr_points": 9619
+      "gtr_rank": 479,
+      "gtr_points": 9602
     },
     {
       "steam_id": "76561199137713381",
       "name": "Hamburber",
-      "elo": 1292.5,
+      "elo": 1283.3,
       "source": "gtr",
-      "gtr_rank": 497,
-      "gtr_points": 8968
+      "gtr_rank": 480,
+      "gtr_points": 8970
     },
     {
       "steam_id": "76561199241178833",
       "name": "ItGnu4",
-      "elo": 1292.2,
+      "elo": 1283.0,
       "source": "gtr",
-      "gtr_rank": 498,
+      "gtr_rank": 481,
       "gtr_points": 8739
     },
     {
       "steam_id": "76561198079467434",
       "name": "D-Licious",
-      "elo": 1292.0,
+      "elo": 1282.7,
       "source": "gtr",
-      "gtr_rank": 499,
-      "gtr_points": 8728
+      "gtr_rank": 482,
+      "gtr_points": 8725
+    },
+    {
+      "steam_id": "76561198035310132",
+      "name": "FunkyLane",
+      "elo": 1282.4,
+      "source": "gtr",
+      "gtr_rank": 483,
+      "gtr_points": 7569
     },
     {
       "steam_id": "76561198111033716",
       "name": "Sir Vito Monkeone",
-      "elo": 1291.7,
+      "elo": 1282.1,
       "source": "gtr",
-      "gtr_rank": 500,
-      "gtr_points": 7365
+      "gtr_rank": 484,
+      "gtr_points": 7382
     },
     {
       "steam_id": "76561199769295432",
       "name": "Packard Bell Legend 10CD",
-      "elo": 1291.4,
+      "elo": 1281.8,
       "source": "gtr",
-      "gtr_rank": 501,
+      "gtr_rank": 485,
       "gtr_points": 7252
     },
     {
       "steam_id": "76561199198965109",
       "name": "sidedwizard8",
-      "elo": 1291.1,
+      "elo": 1281.5,
       "source": "gtr",
-      "gtr_rank": 502,
-      "gtr_points": 6883
+      "gtr_rank": 486,
+      "gtr_points": 6858
     },
     {
-      "steam_id": "76561198311256175",
-      "name": "Topgear266",
-      "elo": 1290.8,
+      "steam_id": "76561198218044547",
+      "name": "Sensfan90",
+      "elo": 1281.2,
       "source": "gtr",
-      "gtr_rank": 503,
-      "gtr_points": 6371
+      "gtr_rank": 487,
+      "gtr_points": 6678
     },
     {
       "steam_id": "76561198267222744",
       "name": "Volcano-iwnl-",
-      "elo": 1290.5,
+      "elo": 1280.9,
       "source": "gtr",
-      "gtr_rank": 504,
-      "gtr_points": 6267
+      "gtr_rank": 488,
+      "gtr_points": 6254
     },
     {
       "steam_id": "76561198063143403",
       "name": "Tango",
-      "elo": 1290.0,
+      "elo": 1280.3,
       "source": "gtr",
-      "gtr_rank": 506,
-      "gtr_points": 5847
+      "gtr_rank": 490,
+      "gtr_points": 5855
     },
     {
       "steam_id": "76561198045493356",
       "name": "Ash",
-      "elo": 1289.7,
+      "elo": 1280.0,
       "source": "gtr",
-      "gtr_rank": 507,
-      "gtr_points": 5743
+      "gtr_rank": 491,
+      "gtr_points": 5739
     },
     {
-      "steam_id": "76561198680182170",
-      "name": "_mellifera",
-      "elo": 1289.4,
+      "steam_id": "76561198052396112",
+      "name": "Mickey",
+      "elo": 1279.7,
       "source": "gtr",
-      "gtr_rank": 508,
-      "gtr_points": 5140
+      "gtr_rank": 492,
+      "gtr_points": 5592
     },
     {
       "steam_id": "76561198047749093",
       "name": "NworBic",
-      "elo": 1289.1,
+      "elo": 1279.4,
       "source": "gtr",
-      "gtr_rank": 509,
-      "gtr_points": 5135
+      "gtr_rank": 493,
+      "gtr_points": 5212
     },
     {
-      "steam_id": "76561199101028752",
-      "name": "[PINK] captancraft",
-      "elo": 1288.8,
+      "steam_id": "76561198680182170",
+      "name": "_mellifera",
+      "elo": 1279.1,
       "source": "gtr",
-      "gtr_rank": 510,
-      "gtr_points": 5015
+      "gtr_rank": 494,
+      "gtr_points": 5156
     },
     {
       "steam_id": "76561197988107979",
       "name": "Spyman510",
-      "elo": 1288.6,
+      "elo": 1278.8,
       "source": "gtr",
-      "gtr_rank": 511,
-      "gtr_points": 5002
+      "gtr_rank": 495,
+      "gtr_points": 5009
+    },
+    {
+      "steam_id": "76561199101028752",
+      "name": "[PINK] captancraft",
+      "elo": 1278.5,
+      "source": "gtr",
+      "gtr_rank": 496,
+      "gtr_points": 4998
     },
     {
       "steam_id": "76561199133397608",
       "name": "SirSnekTV",
-      "elo": 1288.3,
+      "elo": 1278.2,
       "source": "gtr",
-      "gtr_rank": 512,
-      "gtr_points": 4902
-    },
-    {
-      "steam_id": "76561198035310132",
-      "name": "FunkyLane",
-      "elo": 1288.0,
-      "source": "gtr",
-      "gtr_rank": 513,
-      "gtr_points": 4424
+      "gtr_rank": 497,
+      "gtr_points": 4948
     },
     {
       "steam_id": "76561198254293740",
       "name": "AndyKills457",
-      "elo": 1287.7,
+      "elo": 1277.9,
       "source": "gtr",
-      "gtr_rank": 514,
-      "gtr_points": 4399
+      "gtr_rank": 498,
+      "gtr_points": 4270
     },
     {
       "steam_id": "76561199350602531",
       "name": "lynsamson",
-      "elo": 1287.5,
+      "elo": 1277.6,
       "source": "gtr",
-      "gtr_rank": 515,
-      "gtr_points": 3934
+      "gtr_rank": 499,
+      "gtr_points": 3933
     },
     {
       "steam_id": "76561198746974442",
       "name": "ikkirkitty",
-      "elo": 1287.2,
+      "elo": 1277.3,
       "source": "gtr",
-      "gtr_rank": 516,
-      "gtr_points": 3046
+      "gtr_rank": 500,
+      "gtr_points": 3042
     },
     {
       "steam_id": "76561198030485624",
       "name": "Hibbie",
-      "elo": 1286.9,
+      "elo": 1277.0,
       "source": "gtr",
-      "gtr_rank": 517,
-      "gtr_points": 2898
-    },
-    {
-      "steam_id": "76561198202663934",
-      "name": "Leafblower",
-      "elo": 1286.6,
-      "source": "gtr",
-      "gtr_rank": 518,
-      "gtr_points": 2878
+      "gtr_rank": 501,
+      "gtr_points": 2916
     },
     {
       "steam_id": "76561198334296309",
       "name": "inglehiemer",
-      "elo": 1286.4,
+      "elo": 1276.7,
       "source": "gtr",
-      "gtr_rank": 519,
+      "gtr_rank": 502,
       "gtr_points": 2862
+    },
+    {
+      "steam_id": "76561198202663934",
+      "name": "Leafblower",
+      "elo": 1276.4,
+      "source": "gtr",
+      "gtr_rank": 503,
+      "gtr_points": 2819
     },
     {
       "steam_id": "76561198874163453",
       "name": "Elodin_Hammerfaust",
-      "elo": 1286.1,
+      "elo": 1276.1,
       "source": "gtr",
-      "gtr_rank": 520,
-      "gtr_points": 2734
+      "gtr_rank": 504,
+      "gtr_points": 2726
     },
     {
       "steam_id": "76561198881927730",
       "name": "GamerBossHarmon",
-      "elo": 1285.8,
+      "elo": 1275.8,
       "source": "gtr",
-      "gtr_rank": 521,
+      "gtr_rank": 505,
       "gtr_points": 2417
     },
     {
       "steam_id": "76561198820180839",
       "name": "Emdot2",
-      "elo": 1285.5,
+      "elo": 1275.5,
       "source": "gtr",
-      "gtr_rank": 522,
-      "gtr_points": 2332
+      "gtr_rank": 506,
+      "gtr_points": 2337
     },
     {
       "steam_id": "76561197986051734",
       "name": "DonDickler",
-      "elo": 1285.3,
+      "elo": 1275.2,
       "source": "gtr",
-      "gtr_rank": 523,
-      "gtr_points": 2286
+      "gtr_rank": 507,
+      "gtr_points": 2287
     },
     {
       "steam_id": "76561198629546339",
       "name": "dubyu40",
-      "elo": 1285.0,
+      "elo": 1274.9,
       "source": "gtr",
-      "gtr_rank": 524,
+      "gtr_rank": 508,
       "gtr_points": 2195
     },
     {
       "steam_id": "76561198329681804",
       "name": "_DRILL-X_",
-      "elo": 1284.7,
+      "elo": 1274.7,
       "source": "gtr",
-      "gtr_rank": 525,
-      "gtr_points": 2171
-    },
-    {
-      "steam_id": "76561198314238400",
-      "name": "RyuTurtle",
-      "elo": 1284.4,
-      "source": "gtr",
-      "gtr_rank": 526,
-      "gtr_points": 1959
-    },
-    {
-      "steam_id": "76561199211927169",
-      "name": "xtuov_",
-      "elo": 1284.2,
-      "source": "gtr",
-      "gtr_rank": 527,
-      "gtr_points": 1950
+      "gtr_rank": 509,
+      "gtr_points": 2177
     },
     {
       "steam_id": "76561198124610708",
       "name": "Ruffalya",
-      "elo": 1283.9,
+      "elo": 1274.4,
       "source": "gtr",
-      "gtr_rank": 528,
-      "gtr_points": 1929
+      "gtr_rank": 510,
+      "gtr_points": 1954
+    },
+    {
+      "steam_id": "76561198314238400",
+      "name": "RyuTurtle",
+      "elo": 1274.1,
+      "source": "gtr",
+      "gtr_rank": 511,
+      "gtr_points": 1931
     },
     {
       "steam_id": "76561199403629949",
       "name": "Mr_Blockbuilders",
-      "elo": 1283.6,
+      "elo": 1273.8,
       "source": "gtr",
-      "gtr_rank": 529,
-      "gtr_points": 1510
+      "gtr_rank": 512,
+      "gtr_points": 1491
     },
     {
-      "steam_id": "76561199451242491",
-      "name": "super_speedy_sloth",
-      "elo": 1283.4,
+      "steam_id": "76561199084529132",
+      "name": "GhostDog",
+      "elo": 1273.5,
       "source": "gtr",
-      "gtr_rank": 530,
-      "gtr_points": 1398
-    },
-    {
-      "steam_id": "76561199521248636",
-      "name": "Lord Luci XIII.",
-      "elo": 1283.1,
-      "source": "gtr",
-      "gtr_rank": 531,
-      "gtr_points": 1390
+      "gtr_rank": 513,
+      "gtr_points": 1344
     },
     {
       "steam_id": "76561198829628006",
       "name": "_BlackMary_",
-      "elo": 1282.8,
+      "elo": 1273.2,
       "source": "gtr",
-      "gtr_rank": 532,
-      "gtr_points": 1328
+      "gtr_rank": 514,
+      "gtr_points": 1327
     },
     {
       "steam_id": "76561198024086963",
       "name": "Andy",
-      "elo": 1282.6,
+      "elo": 1272.9,
       "source": "gtr",
-      "gtr_rank": 533,
-      "gtr_points": 1054
+      "gtr_rank": 515,
+      "gtr_points": 1159
     },
     {
       "steam_id": "76561198096997553",
       "name": "F34st",
-      "elo": 1282.3,
+      "elo": 1272.6,
       "source": "gtr",
-      "gtr_rank": 534,
-      "gtr_points": 773
+      "gtr_rank": 516,
+      "gtr_points": 759
     },
     {
       "steam_id": "76561198350602294",
       "name": "Zaramion",
-      "elo": 1282.0,
+      "elo": 1272.3,
       "source": "gtr",
-      "gtr_rank": 535,
-      "gtr_points": 576
+      "gtr_rank": 517,
+      "gtr_points": 584
     },
     {
       "steam_id": "76561198086039477",
       "name": "ASIX",
-      "elo": 1281.8,
+      "elo": 1272.1,
       "source": "gtr",
-      "gtr_rank": 536,
+      "gtr_rank": 518,
       "gtr_points": 440
     },
     {
       "steam_id": "76561199043031353",
       "name": "bumiretu",
-      "elo": 1281.5,
+      "elo": 1271.8,
       "source": "gtr",
-      "gtr_rank": 537,
-      "gtr_points": 419
+      "gtr_rank": 519,
+      "gtr_points": 418
+    },
+    {
+      "steam_id": "76561198046012753",
+      "name": "iceberg013",
+      "elo": 1271.5,
+      "source": "gtr",
+      "gtr_rank": 520,
+      "gtr_points": 207
     },
     {
       "steam_id": "76561198261442524",
       "name": "Hochhaus",
-      "elo": 1281.2,
+      "elo": 1271.2,
       "source": "gtr",
-      "gtr_rank": 538,
-      "gtr_points": 68
+      "gtr_rank": 521,
+      "gtr_points": 67
     },
     {
       "steam_id": "76561198365937325",
       "name": "SonSoni◥▶ ◀◤",
-      "elo": 1281.0,
+      "elo": 1270.9,
       "source": "gtr",
-      "gtr_rank": 539,
+      "gtr_rank": 522,
       "gtr_points": 3
     },
     {
       "steam_id": "76561198016137221",
       "name": "Dj Soundboost",
-      "elo": 1280.7,
+      "elo": 1270.6,
       "source": "gtr",
-      "gtr_rank": 540,
+      "gtr_rank": 523,
       "gtr_points": 2
     },
     {
       "steam_id": "76561198417831007",
       "name": "Luro",
-      "elo": 1280.4,
+      "elo": 1270.4,
       "source": "gtr",
-      "gtr_rank": 541,
+      "gtr_rank": 524,
       "gtr_points": 1
     }
   ]
